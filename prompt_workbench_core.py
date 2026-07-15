@@ -18,6 +18,9 @@ MANUAL_SOURCES = [
     "/home/director/wordsmith/manuals/AI_Boundary_State_Field_Manual.txt",
     "/home/director/wordsmith/manuals/AI_Coding_Field_Manual.txt",
     "/home/director/wordsmith/manuals/AI_Runtime_Field_Manual.md",
+    "/home/director/wordsmith/manuals/AI_Commercial_Field_Manual.md",
+    "/home/director/wordsmith/manuals/AI_Document_Field_Manual.md",
+    "/home/director/wordsmith/manuals/AI_Outcome_Field_Manual.md",
 ]
 
 WORKBENCH_ROOT = Path("/home/director/wordsmith")
@@ -1062,13 +1065,136 @@ def _parse_runtime_manual(path: str) -> list[ManualTokenEntry]:
     return entries
 
 
+def _parse_class_sectioned_manual(path: str, *, layer: str) -> list[ManualTokenEntry]:
+    """
+    Shared parser for manuals using the "# <Roman>. Class <N> -- <Title>"
+    section convention plus "## `[token]`" token headings -- the same
+    structural convention as the Runtime manual. Commercial and Outcome
+    manuals both use this convention (confirmed by heading-pattern grep
+    before writing this). Category comes from the class title; layer is a
+    fixed value per manual since these manuals' tokens all describe one kind
+    of thing (what's being built, or what state is targeted) rather than
+    mixing layers within the manual the way Runtime's own tokens do.
+    """
+    entries: list[ManualTokenEntry] = []
+    lines = Path(path).read_text(encoding="utf-8").splitlines()
+    current_class = ""
+    token: str | None = None
+    buffer: list[str] = []
+
+    def flush() -> None:
+        nonlocal token, buffer
+        if not token:
+            return
+        text = "\n".join(line.rstrip() for line in buffer).strip()
+        if text:
+            entries.append(
+                ManualTokenEntry(
+                    token=token,
+                    layer=layer,
+                    category=_slugify(current_class) if current_class else None,
+                    source_path=path,
+                    section=current_class,
+                    text=text,
+                    terms=_term_counter(text),
+                )
+            )
+        token = None
+        buffer = []
+
+    for line in lines:
+        stripped = line.strip()
+        if stripped.startswith("# ") and "Class" in stripped:
+            flush()
+            current_class = stripped.split("—", 1)[-1].strip() if "—" in stripped else stripped.lstrip("# ").strip()
+            continue
+        match = MANUAL_BOUNDARY_TOKEN_HEADING_RE.match(stripped)
+        if match:
+            flush()
+            token = match.group(1)
+            continue
+        if token:
+            buffer.append(line)
+
+    flush()
+    return entries
+
+
+def _parse_commercial_manual(path: str) -> list[ManualTokenEntry]:
+    return _parse_class_sectioned_manual(path, layer="artifact")
+
+
+def _parse_outcome_manual(path: str) -> list[ManualTokenEntry]:
+    return _parse_class_sectioned_manual(path, layer="boundary_state")
+
+
+DOCUMENT_TOKEN_HEADING_RE = re.compile(r"^####\s+Token:\s*\[([a-z0-9][a-z0-9\-\.]*)\]\s*$", re.IGNORECASE)
+
+
+def _parse_document_manual(path: str) -> list[ManualTokenEntry]:
+    """
+    Document manual uses a distinct, deeper heading convention than the
+    other 5 manuals: "## Class: <Name>" / "### Subclass: <Name>" /
+    "#### Token: [token]" / "##### <field>" sub-fields. All entries are
+    document-genre or document-construction tokens -- they describe what
+    kind of artifact is being produced, the same role Coding manual's
+    uniform artifact-layer tokens play -- so layer is fixed to "artifact"
+    here too, with category from the Class name.
+    """
+    entries: list[ManualTokenEntry] = []
+    lines = Path(path).read_text(encoding="utf-8").splitlines()
+    current_class = ""
+    token: str | None = None
+    buffer: list[str] = []
+
+    def flush() -> None:
+        nonlocal token, buffer
+        if not token:
+            return
+        text = "\n".join(line.rstrip() for line in buffer).strip()
+        if text:
+            entries.append(
+                ManualTokenEntry(
+                    token=token,
+                    layer="artifact",
+                    category=_slugify(current_class) if current_class else None,
+                    source_path=path,
+                    section=current_class,
+                    text=text,
+                    terms=_term_counter(text),
+                )
+            )
+        token = None
+        buffer = []
+
+    for line in lines:
+        stripped = line.strip()
+        if stripped.startswith("## Class:"):
+            flush()
+            current_class = stripped.split(":", 1)[-1].strip()
+            continue
+        match = DOCUMENT_TOKEN_HEADING_RE.match(stripped)
+        if match:
+            flush()
+            token = match.group(1)
+            continue
+        if token:
+            buffer.append(line)
+
+    flush()
+    return entries
+
+
 @lru_cache(maxsize=1)
 def build_manual_index() -> tuple[list[ManualTokenEntry], dict[str, int], int]:
     entries: list[ManualTokenEntry] = []
-    boundary_path, coding_path, runtime_path = MANUAL_SOURCES
+    boundary_path, coding_path, runtime_path, commercial_path, document_path, outcome_path = MANUAL_SOURCES
     entries.extend(_parse_boundary_manual(boundary_path))
     entries.extend(_parse_coding_manual(coding_path))
     entries.extend(_parse_runtime_manual(runtime_path))
+    entries.extend(_parse_commercial_manual(commercial_path))
+    entries.extend(_parse_document_manual(document_path))
+    entries.extend(_parse_outcome_manual(outcome_path))
     document_frequency: dict[str, int] = {}
     for entry in entries:
         for term in entry.terms:
