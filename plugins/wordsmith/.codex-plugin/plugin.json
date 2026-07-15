@@ -1,0 +1,38 @@
+{
+  "name": "wordsmith",
+  "version": "1.0.0+codex.20260715194027",
+  "description": "Deterministic Field Manual search for agent-authored operative contracts.",
+  "author": {
+    "name": "DocWobble",
+    "url": "https://github.com/DocWobble"
+  },
+  "homepage": "https://github.com/DocWobble/wordsmith",
+  "repository": "https://github.com/DocWobble/wordsmith",
+  "keywords": [
+    "prompt-compilation",
+    "operative-contract",
+    "field-manuals",
+    "deterministic-search",
+    "provenance"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Wordsmith",
+    "shortDescription": "Compile clear requests into source-grounded operative contracts.",
+    "longDescription": "Search six governed AI Field Manuals deterministically, compare token boundaries, and guide the active Codex agent in writing a traceable operative contract without local-model inference.",
+    "developerName": "DocWobble",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Shell"
+    ],
+    "websiteURL": "https://github.com/DocWobble/wordsmith",
+    "defaultPrompt": [
+      "Use Wordsmith to compile this request into an operative contract.",
+      "Search the Field Manuals for the right token stack.",
+      "Inspect and contrast these Wordsmith tokens."
+    ],
+    "brandColor": "#6D28D9"
+  }
+}

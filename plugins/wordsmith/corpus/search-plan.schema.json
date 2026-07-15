@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Wordsmith Search Plan",
+  "type": "object",
+  "required": ["prompt", "searches"],
+  "properties": {
+    "prompt": {"type": "string"},
+    "context": {"type": "object"},
+    "result_limit": {"type": "integer", "minimum": 1},
+    "searches": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["seed"],
+        "properties": {
+          "seed": {"type": "string", "minLength": 1},
+          "layers": {"type": "array", "items": {"enum": ["artifact", "behavior", "runtime", "authority", "boundary_state", "assurance", "gate", "evidence"]}},
+          "limit": {"type": "integer", "minimum": 1},
+          "expand": {"type": "object"}
+        }
+      }
+    }
+  }
+}
