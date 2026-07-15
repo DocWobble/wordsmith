@@ -1,0 +1,1477 @@
+# Boundary-State Token Manual
+
+## Semantic Macros for Complete, Accepted, and Transferable Artifacts
+
+### Purpose
+
+The existing *AI Coding Field Manual* identifies high-density **artifact tokens** such as `[wizard]`, `[dashboard]`, `[workbench]`, and `[review-queue]`. Those tokens tell a coding AI **what kind of thing to build**. Its supplemental tokens tell the AI **what kind of logic must exist inside that thing**.
+
+This manual adds a third layer:
+
+> **Boundary-state tokens tell the AI what must be true before the thing can cross a professional boundary.**
+
+Examples:
+
+- “Treat this image as a **contract**.”
+- “Make the site **production-ready**.”
+- “Prepare a **camera-ready** paper.”
+- “Return a **counsel-ready** disclosure.”
+- “Deliver a **manufacturing-ready** design package.”
+- “Make the dataset **FAIR** and **machine-actionable**.”
+- “Perform a **production readiness review**.”
+
+These phrases are not ordinary adjectives. They are compressed institutional schemas. Each invokes a latent checklist of required properties, evidence, failure modes, recipients, and handoff conditions.
+
+---
+
+# I. Core Model
+
+## The Four Token Layers
+
+A high-control prompt can be understood as four stacked token classes.
+
+### 1. Artifact token — what exists
+
+Examples:
+
+`[homepage]`  
+`[intake-flow]`  
+`[analytics-workbench]`  
+`[technical-report]`  
+`[invention-disclosure]`
+
+### 2. Behavior token — what it does
+
+Examples:
+
+`[constraint-solver]`  
+`[risk-scoring-engine]`  
+`[lineage-explorer]`  
+`[evaluation-harness]`  
+`[example-drawer]`
+
+### 3. Authority token — what governs it
+
+Examples:
+
+`[contract]`  
+`[canonical-reference]`  
+`[normative-specification]`  
+`[golden-master]`  
+`[single-source-of-truth]`
+
+### 4. Boundary-state token — what must be true at completion
+
+Examples:
+
+`[production-ready]`  
+`[camera-ready]`  
+`[audit-ready]`  
+`[manufacturing-ready]`  
+`[handoff-ready]`  
+`[WCAG-2.2-AA-conformant]`
+
+A useful prompt therefore has the form:
+
+> Build a **[artifact]** with **[behavior]**. Treat **[reference]** as the **[authority token]**. Deliver the result in **[boundary state]**, against **[named standard or receiving institution]**, with an **[acceptance manifest]** proving completion.
+
+Example:
+
+> Build a `[company-homepage]` with an inline `[artifact-carousel]`. Treat the approved screenshot as the `[canonical visual contract]`. Deliver a `[production-ready]`, `[WCAG 2.2 AA-conformant]`, `[observable]`, and `[handoff-ready]` implementation. Preserve the locked copy and page topology. Return an `[acceptance manifest]` mapping every inferred obligation to implementation evidence.
+
+---
+
+# II. Qualification Rule
+
+A phrase qualifies as a boundary-state token when it has all or most of these properties:
+
+1. **It names a recognized transition.**  
+   The artifact is moving from one role, environment, or institution to another.
+
+2. **It implies multiple independent obligations.**  
+   “Production-ready” invokes more than functional code. “Camera-ready” invokes more than proofreading.
+
+3. **It has a receiving party.**  
+   Operations, publishers, counsel, auditors, manufacturing, regulators, boards, customers, field personnel, or another system.
+
+4. **Omissions have predictable consequences.**  
+   Rejection, deployment failure, inability to maintain, regulatory deficiency, rework, unsafe operation, or broken handoff.
+
+5. **Completion can be tested or reviewed.**  
+   The token can be expanded into acceptance criteria, evidence, and pass/fail status.
+
+6. **The term materially changes AI output.**  
+   It causes the model to infer missing lifecycle work rather than merely change tone.
+
+## Non-qualifying adjectives
+
+These usually lack a stable hidden checklist:
+
+`professional`  
+`polished`  
+`modern`  
+`beautiful`  
+`robust`  
+`clean`  
+`high quality`  
+`enterprise-grade`  
+`best practice`  
+`world-class`  
+`finished`
+
+They describe desired impression, not a receiving boundary.
+
+A useful upgrade is:
+
+- “professional” → `[client-ready]` or `[board-ready]`
+- “robust” → `[fault-tolerant]`, `[recoverable]`, or `[load-tested]`
+- “secure” → `[CIS-hardened]`, `[threat-modeled]`, or `[least-privilege]`
+- “accessible” → `[WCAG 2.2 AA-conformant]`
+- “finished” → `[production-ready]`, `[camera-ready]`, or `[handoff-ready]`
+- “accurate” → `[verified]`, `[validated]`, or `[citation-audited]`
+
+---
+
+# III. Checklist Strength
+
+Not all tokens carry equal force. Classify them before relying on them.
+
+## Level A — Normative tokens
+
+The checklist is defined by a standard, regulation, formal specification, or explicit institutional procedure.
+
+Examples:
+
+`[WCAG 2.2 AA-conformant]`  
+`[CIS-hardened]`  
+`[FAIR]`  
+`[camera-ready for ACM publication]`  
+`[flight-ready under a named readiness review]`  
+`[spec-conformant]`
+
+These are the strongest tokens because the receiving criteria are externally defined.
+
+## Level B — Institutional tokens
+
+The term is recognized, but the checklist is organization- or project-specific.
+
+Examples:
+
+`[production-ready]`  
+`[launch-ready]`  
+`[release-ready]`  
+`[audit-ready]`  
+`[manufacturing-ready]`  
+`[submission-ready]`  
+`[operationally ready]`
+
+These work well when the environment, owner, and risk profile are named.
+
+## Level C — Practitioner tokens
+
+The phrase is common and useful, but the checklist depends heavily on audience and context.
+
+Examples:
+
+`[board-ready]`  
+`[investor-ready]`  
+`[counsel-ready]`  
+`[client-ready]`  
+`[portfolio-ready]`  
+`[sales-ready]`
+
+These should be paired with a named recipient and decision.
+
+Example:
+
+> “Make this board-ready” is weaker than “Make this board-ready for a go/no-go decision on a $2M Phase I program.”
+
+---
+
+# IV. Class I — Authority and Fidelity Operators
+
+These tokens establish which source governs the output and how deviations are judged.
+
+---
+
+## `[contract]`
+
+**Taxon:** Authority Operator → Binding Acceptance Source  
+**Implicit checklist:** Preserve all specified relationships; deviations require justification; conflicts are resolved in favor of the contract; output is judged against the source, not against generic conventions.  
+**Use when:** A screenshot, document, schema, or example must control implementation.  
+**Strong prompt:** “Treat the approved screenshot as a binding visual contract. Preserve topology, hierarchy, density, copy relationships, and interaction placement. Deviations are defects unless required for accessibility or function.”  
+**Not this:** “Use this as inspiration.”
+
+A contract changes the model’s task from *design something similar* to *satisfy an external acceptance source*.
+
+---
+
+## `[canonical-reference]`
+
+**Taxon:** Authority Operator → Conflict Resolver  
+**Implicit checklist:** One reference wins when examples disagree; derivative artifacts inherit its rules; later variants cannot silently override it.  
+**Use when:** Multiple mockups, docs, or implementations exist.  
+**Prompt shape:** “The collapsed desktop mockup is canonical for the page. The expanded mockup is canonical only for the drawer.”
+
+---
+
+## `[normative-specification]`
+
+**Taxon:** Authority Operator → Requirement Source  
+**Implicit checklist:** Mandatory versus optional language is preserved; conformance is tested; undefined behavior is surfaced; implementation choices cannot contradict the specification.  
+**Use when:** Working from standards, protocols, APIs, contracts, or formal schemas.  
+**Prompt shape:** “Treat `schema.json` as normative. Documentation and UI examples are informative where they conflict.”
+
+---
+
+## `[single-source-of-truth]`
+
+**Taxon:** Authority Operator → State Consolidation Rule  
+**Implicit checklist:** Duplicate values are derived rather than independently edited; version/date/identity fields remain synchronized; downstream outputs trace to one source.  
+**Use when:** A master YAML, database record, design token file, or configuration should drive all outputs.  
+**Prompt shape:** “Make `design-tokens.json` the single source of truth; generate CSS variables from it and reject drift.”
+
+---
+
+## `[golden-master]`
+
+**Taxon:** Authority Operator → Regression Baseline  
+**Implicit checklist:** Exact or tolerance-bounded comparison; changes are reviewed as diffs; update requires explicit approval; regressions are detectable.  
+**Use when:** Visual snapshots, document outputs, model outputs, or serialized files must remain stable.  
+**Prompt shape:** “Treat these rendered PDFs as golden masters and add regression checks for page count, section order, and key geometry.”
+
+---
+
+## `[reference-implementation]`
+
+**Taxon:** Authority Operator → Executable Interpretation  
+**Implicit checklist:** Demonstrates intended behavior; resolves ambiguous prose; examples work; edge cases are visible; downstream implementers can compare behavior.  
+**Use when:** A spec needs a concrete, runnable exemplar.  
+**Prompt shape:** “Build a minimal reference implementation, not a feature-complete product.”
+
+---
+
+## `[baseline]`
+
+**Taxon:** Authority Operator → Controlled Starting State  
+**Implicit checklist:** Current behavior is captured; deltas are measured; non-target behavior is preserved; improvements are attributable.  
+**Use when:** The requested change must not become a rewrite.  
+**Prompt shape:** “Treat the current implementation as the functional baseline. Apply only the material-depth delta.”
+
+---
+
+## `[design-freeze]`
+
+**Taxon:** Authority Operator → Change-Control Boundary  
+**Implicit checklist:** Geometry, interfaces, major requirements, and named decisions stop drifting; changes require impact analysis and approval.  
+**Use when:** The design is ready to move into implementation, validation, or manufacturing.  
+**Prompt shape:** “Freeze page topology and copy. Only token values and shared material styles remain open.”
+
+---
+
+## `[contract-faithful]`
+
+**Taxon:** Authority Operator → Fidelity State  
+**Implicit checklist:** Output can be traced back to contract clauses or visual regions; no silent reinterpretation; exceptions are enumerated.  
+**Use when:** You want implementation fidelity without demanding pixel identity where responsiveness requires adaptation.
+
+---
+
+# V. Class II — Completion and Release States
+
+These tokens describe whether an artifact can leave development and enter use.
+
+---
+
+## `[Definition-of-Done]`
+
+**Taxon:** Completion State → Shared Quality Boundary  
+**Implicit checklist:** The team has a formal, shared description of complete; unfinished quality work cannot be hidden inside “done”; the artifact is potentially releasable.  
+**Use when:** You need the AI to create or obey an explicit completion standard.  
+**Prompt shape:** “Derive a Definition of Done for this static site, then implement until every item passes.”
+
+This is the meta-token for creating a project-specific checklist.
+
+---
+
+## `[production-ready]`
+
+**Taxon:** Readiness State → Development-to-Operations Handoff  
+**Implicit checklist:** Functional completeness, real routes and data paths, responsive behavior, accessibility, security posture, configuration, error states, performance, metadata, deployment packaging, observability, operational documentation, fallbacks, and maintainability.  
+**Use when:** A prototype must become deployable and operable.  
+**Prompt shape:** “Make the site production-ready for static hosting on Cloudflare Pages. Implement the work, not merely a readiness report.”  
+**Required qualifier:** Name the hosting model, traffic/risk profile, and data sensitivity where relevant.
+
+---
+
+## `[deployment-ready]`
+
+**Taxon:** Readiness State → Environment Entry  
+**Implicit checklist:** Build succeeds from clean checkout; environment variables are declared; dependencies are pinned; migrations/configuration are defined; deployment command exists; health checks and rollback assumptions are stated.  
+**Use when:** The code is complete but not yet packaged for an environment.  
+**Boundary:** Narrower than production-ready.
+
+---
+
+## `[operationally-ready]`
+
+**Taxon:** Readiness State → Operator Acceptance  
+**Implicit checklist:** Monitoring, alerts, ownership, runbooks, incident paths, capacity assumptions, backup/restore, dependencies, maintenance tasks, and support boundaries exist.  
+**Use when:** A deployed system must be sustainably operated.  
+**Prompt shape:** “Make the service operationally ready for a two-person on-call rotation.”
+
+---
+
+## `[launch-ready]`
+
+**Taxon:** Readiness State → Public Release Gate  
+**Implicit checklist:** Product behavior, support, communications, analytics, capacity, rollback, stakeholder approvals, known issues, and launch-day ownership are resolved.  
+**Use when:** A working product is approaching public exposure.  
+**Boundary:** Launch-ready includes coordination beyond code.
+
+---
+
+## `[release-ready]`
+
+**Taxon:** Readiness State → Version Approval Gate  
+**Implicit checklist:** Scope is frozen; tests pass; blockers are closed or accepted; versioning and notes exist; artifacts are built; compatibility and migration are addressed; rollback exists.  
+**Use when:** Producing a specific distributable version.
+
+---
+
+## `[release-candidate]`
+
+**Taxon:** Readiness State → Final Verification Build  
+**Implicit checklist:** Intended release content is complete; only release-blocking defects should change it; testing is against the actual candidate artifact.  
+**Use when:** You need the AI to stop feature work and enter stabilization.  
+**Boundary:** A release candidate is not a final release.
+
+---
+
+## `[general-availability-ready]`
+
+**Taxon:** Readiness State → Supported Public Product  
+**Implicit checklist:** Stable interfaces, support policy, documentation, availability expectations, billing/entitlement behavior, upgrade path, deprecation policy, and operational ownership.  
+**Use when:** Moving beyond preview/beta into a supported product state.
+
+---
+
+## `[ship-ready]`
+
+**Taxon:** Readiness State → Distribution Boundary  
+**Implicit checklist:** Final artifacts are packaged, named, versioned, licensed, checksummed where appropriate, documented, and ready for recipient use.  
+**Use when:** The core work is complete but distribution packaging matters.
+
+---
+
+## `[turnkey]`
+
+**Taxon:** Consumption State → Minimal-Integration Delivery  
+**Implicit checklist:** Installation/setup is bounded; defaults are usable; required dependencies are included or clearly provisioned; recipient does not need hidden creator knowledge.  
+**Use when:** Delivering to a non-specialist operator or client.  
+**Caution:** “Turnkey” is meaningless unless setup assumptions are stated.
+
+---
+
+## `[drop-in]`
+
+**Taxon:** Integration State → Replacement Compatibility  
+**Implicit checklist:** Interfaces, dimensions, schemas, dependencies, behavior, and migration expectations match the target slot.  
+**Use when:** A component should replace or attach to an existing one with minimal changes.
+
+---
+
+# VI. Class III — Handoff and Recipient States
+
+These tokens name the professional who receives the artifact and therefore invoke that recipient’s minimum usable package.
+
+---
+
+## `[handoff-ready]`
+
+**Taxon:** Handoff State → Creator-to-Next-Owner Transfer  
+**Implicit checklist:** Current state, architecture, decisions, dependencies, setup, known defects, credentials/config boundaries, operating instructions, and next actions are documented.  
+**Use when:** Another person or agent must continue without interrogating the creator.  
+**Prompt shape:** “Make the repository handoff-ready for an unfamiliar senior developer.”
+
+---
+
+## `[camera-ready]` / `[publication-ready]`
+
+**Taxon:** Handoff State → Author-to-Publisher Transfer  
+**Implicit checklist:** Final accepted content, required template, author metadata, rights forms, citations, figures, accessibility requirements, classification/keywords, supplementary files, and venue validation.  
+**Use when:** Preparing an accepted paper for publication.  
+**Required qualifier:** Name the venue and year; camera-ready instructions vary.
+
+---
+
+## `[submission-ready]`
+
+**Taxon:** Handoff State → Applicant-to-Review-System Transfer  
+**Implicit checklist:** Required sections, formatting, attachments, identifiers, validation rules, declarations, internal consistency, and portal-compatible files.  
+**Use when:** The next action is formal submission.  
+**Required qualifier:** Name the agency, solicitation, court, journal, or portal.
+
+---
+
+## `[reviewer-ready]`
+
+**Taxon:** Handoff State → Author-to-Evaluator Transfer  
+**Implicit checklist:** Reader orientation, explicit decision question, evidence traceability, bounded claims, accessible figures, anticipated objections, and no dependence on oral explanation.  
+**Use when:** Material will face skeptical technical review.
+
+---
+
+## `[board-ready]`
+
+**Taxon:** Handoff State → Operator-to-Governing Decision Body  
+**Implicit checklist:** Decision request, strategic context, material risks, options, financial/operational consequences, recommendation, owner, and next action.  
+**Use when:** The artifact supports a board decision rather than education.  
+**Prompt shape:** “Make this board-ready for a go/no-go decision on a nine-month R&D program.”
+
+---
+
+## `[investor-ready]`
+
+**Taxon:** Handoff State → Company-to-Capital Provider  
+**Implicit checklist:** Company/product thesis, market, evidence, differentiation, business model, use of funds, risks, milestones, and coherent diligence path.  
+**Use when:** Preparing for investor review.  
+**Caution:** It does not authorize invented traction or proof.
+
+---
+
+## `[diligence-ready]`
+
+**Taxon:** Handoff State → Seller/Founder-to-Diligence Team  
+**Implicit checklist:** Claims are supported; source documents are organized; assumptions and liabilities are visible; ownership and provenance are traceable; open questions have owners.  
+**Use when:** Preparing a company, technology, or transaction for technical/commercial diligence.
+
+---
+
+## `[counsel-ready]`
+
+**Taxon:** Handoff State → Technical Originator-to-Legal Counsel  
+**Implicit checklist:** Facts, dates, actors, mechanism, variants, supporting evidence, known disclosures, decision context, and open legal questions are organized without pretending to give legal advice.  
+**Use when:** Preparing invention, dispute, transaction, or compliance material for counsel.
+
+---
+
+## `[patent-counsel-ready]`
+
+**Taxon:** Handoff State → Inventor-to-Patent Practitioner  
+**Implicit checklist:** Problem solved, operating principle, embodiments, alternatives, figures, novelty context, inventorship facts, public-disclosure dates, limitations, and supporting files.  
+**Use when:** Converting invention knowledge into attorney-usable technical material.
+
+---
+
+## `[audit-ready]`
+
+**Taxon:** Handoff State → Operator-to-Auditor  
+**Implicit checklist:** Controls are defined; evidence exists; ownership and period are clear; records are retrievable; changes are traceable; exceptions are documented; claims reconcile to evidence.  
+**Use when:** Preparing for financial, security, quality, or compliance audit.  
+**Required qualifier:** Name the audit framework and period.
+
+---
+
+## `[regulator-ready]`
+
+**Taxon:** Handoff State → Sponsor/Manufacturer-to-Regulator  
+**Implicit checklist:** Required format, traceability, risk management, evidence, signatures, version control, declarations, and response readiness.  
+**Use when:** Preparing for a named regulator or formal review body.  
+**Caution:** This token must be tied to jurisdiction and submission type.
+
+---
+
+## `[procurement-ready]`
+
+**Taxon:** Handoff State → Requestor-to-Purchasing Function  
+**Implicit checklist:** Scope, specifications, acceptance criteria, quantities, budget basis, vendor requirements, evaluation criteria, terms, and approval route.  
+**Use when:** Turning a need into something purchasing can source and compare.
+
+---
+
+## `[operator-ready]`
+
+**Taxon:** Handoff State → Builder-to-Daily User  
+**Implicit checklist:** Installation, startup, normal operation, alarms, routine maintenance, failure recovery, shutdown, and escalation are usable by the intended operator.
+
+---
+
+## `[maintainer-ready]`
+
+**Taxon:** Handoff State → Builder-to-Future Maintainer  
+**Implicit checklist:** Architecture, local setup, tests, dependencies, conventions, failure modes, upgrade path, and known debt are documented and discoverable.
+
+---
+
+## `[client-ready]`
+
+**Taxon:** Handoff State → Internal-to-External Delivery  
+**Implicit checklist:** Internal notes removed; terminology is audience-appropriate; files are named and packaged; assumptions and scope boundaries are explicit; next actions are clear.  
+**Caution:** Weaker than a named institutional state. Pair with a concrete client role.
+
+---
+
+# VII. Class IV — Verification, Validation, and Assurance States
+
+These tokens specify what kind of confidence exists and how it was earned.
+
+---
+
+## `[verified]`
+
+**Taxon:** Assurance State → Built-Right Evidence  
+**Implicit checklist:** Output matches specified inputs or requirements; checks are objective; discrepancies are recorded.  
+**Use when:** Asking whether implementation conforms to its specification.
+
+---
+
+## `[validated]`
+
+**Taxon:** Assurance State → Right-Thing Evidence  
+**Implicit checklist:** The artifact fulfills intended use in representative conditions; acceptance criteria and evidence are defined.  
+**Use when:** Asking whether the result actually serves its intended purpose.
+
+**Distinction:** Verification asks “Did we build it according to the specification?” Validation asks “Does the result work for the intended use?”
+
+---
+
+## `[qualified]`
+
+**Taxon:** Assurance State → Capability Demonstration  
+**Implicit checklist:** A process, component, person, supplier, or system has demonstrated capability under defined conditions.  
+**Use when:** Acceptance depends on controlled test conditions and limits.
+
+---
+
+## `[certified]`
+
+**Taxon:** Assurance State → Authorized Conformity Statement  
+**Implicit checklist:** A recognized authority or defined process has attested conformance.  
+**Use when:** Actual certification exists or is the target.  
+**Caution:** Do not use as decorative language. A coding AI cannot truthfully certify its own output.
+
+---
+
+## `[fit-for-purpose]`
+
+**Taxon:** Assurance State → Intended-Use Adequacy  
+**Implicit checklist:** User, environment, constraints, performance threshold, and unacceptable failure are named; result is judged against that context.  
+**Use when:** General perfection is irrelevant but a bounded use case matters.
+
+---
+
+## `[spec-conformant]`
+
+**Taxon:** Assurance State → Requirement Compliance  
+**Implicit checklist:** Every mandatory requirement is mapped to evidence; deviations and extensions are explicit; ambiguous clauses are surfaced.  
+**Use when:** A formal spec exists.
+
+---
+
+## `[WCAG-2.2-AA-conformant]`
+
+**Taxon:** Assurance State → Accessibility Conformance  
+**Implicit checklist:** Applicable WCAG success criteria at Level A and AA are met across complete processes and supported technologies; keyboard, semantics, focus, contrast, motion, forms, errors, and alternatives are addressed.  
+**Use when:** Delivering web content with a specific accessibility target.  
+**Boundary:** Stronger and clearer than “accessible.”
+
+---
+
+## `[CIS-hardened]`
+
+**Taxon:** Assurance State → Secure Configuration Baseline  
+**Implicit checklist:** System configuration is compared against a named CIS Benchmark and profile; deviations are documented; hardening does not silently break required function.  
+**Use when:** Securing operating systems, cloud images, databases, containers, or other covered platforms.
+
+---
+
+## `[threat-modeled]`
+
+**Taxon:** Assurance State → Attack-Surface Analysis  
+**Implicit checklist:** Assets, trust boundaries, actors, abuse paths, controls, residual risk, and owners are documented.  
+**Use when:** Security work must address system design rather than only configuration.
+
+---
+
+## `[security-reviewed]`
+
+**Taxon:** Assurance State → Independent Security Examination  
+**Implicit checklist:** Scope, threat assumptions, findings, severity, evidence, remediation, and residual risks are documented.  
+**Use when:** A review occurred or must occur.  
+**Boundary:** Not equivalent to “secure.”
+
+---
+
+## `[hardened]`
+
+**Taxon:** Assurance State → Reduced Attack/Failure Surface  
+**Implicit checklist:** Unnecessary services and permissions are removed; defaults are tightened; abuse paths are reduced; logging and recovery remain intact.  
+**Use when:** The baseline is functional but too permissive.  
+**Required qualifier:** Hardened against what, using which baseline?
+
+---
+
+## `[reproducible]`
+
+**Taxon:** Assurance State → Repeatable Result  
+**Implicit checklist:** Inputs, environment, versions, methods, random seeds where relevant, and execution steps are captured; another party can reproduce the result.  
+**Use when:** Research, analysis, builds, or generated artifacts must be independently repeatable.
+
+---
+
+## `[traceable]`
+
+**Taxon:** Assurance State → Requirement-to-Evidence Linkage  
+**Implicit checklist:** Origins and downstream relationships are explicit; each claim/output maps to inputs, decisions, tests, or requirements.  
+**Use when:** Regulated, technical, or high-risk artifacts must survive review.
+
+---
+
+## `[auditable]`
+
+**Taxon:** Assurance State → Inspectable Decision History  
+**Implicit checklist:** Events, actors, timestamps, changes, evidence, exceptions, and approvals are retained and retrievable.  
+**Use when:** Future dispute or review is expected.
+
+---
+
+## `[citation-audited]`
+
+**Taxon:** Assurance State → Claim-to-Source Support  
+**Implicit checklist:** Claims are extracted; citations are present; sources actually support the claim; unsupported spans and overreach are flagged.  
+**Use when:** AI-assisted research or technical writing must remain grounded.
+
+---
+
+## `[red-teamed]`
+
+**Taxon:** Assurance State → Adversarial Examination  
+**Implicit checklist:** Hostile users, skeptical reviewers, edge cases, abuse paths, and failure-inducing inputs were deliberately tested; findings and mitigations are recorded.  
+**Use when:** Normal-path testing is insufficient.
+
+---
+
+# VIII. Class V — Operational Lifecycle States
+
+These tokens prevent “production-ready” from collapsing into “it deployed once.”
+
+---
+
+## `[observable]`
+
+**Taxon:** Lifecycle State → Internal-State Visibility  
+**Implicit checklist:** Logs, metrics, traces or equivalent evidence expose behavior; identifiers correlate events; failure states are diagnosable; sensitive data is controlled.  
+**Use when:** Operators need to determine what happened and why.
+
+---
+
+## `[monitorable]`
+
+**Taxon:** Lifecycle State → Health Detection  
+**Implicit checklist:** Health indicators, thresholds, dashboards, alerts, and owners exist.  
+**Boundary:** Monitoring detects conditions; observability supports investigation.
+
+---
+
+## `[on-call-ready]`
+
+**Taxon:** Lifecycle State → Human Response Readiness  
+**Implicit checklist:** Alerts are actionable; escalation is defined; runbooks exist; access works; known failure modes and rollback paths are documented.  
+**Use when:** Humans must respond outside normal development flow.
+
+---
+
+## `[runbook-complete]`
+
+**Taxon:** Lifecycle State → Repeatable Operational Procedure  
+**Implicit checklist:** Preconditions, commands/actions, expected outputs, decision branches, stop conditions, rollback, and evidence capture are present.
+
+---
+
+## `[recoverable]`
+
+**Taxon:** Lifecycle State → Restoration Capability  
+**Implicit checklist:** Backup/restore or reconstruction path exists; recovery objectives are named; restore is tested; dependencies and data loss bounds are known.
+
+---
+
+## `[rollback-ready]`
+
+**Taxon:** Lifecycle State → Safe Reversal  
+**Implicit checklist:** Previous state is available; compatibility and data implications are understood; trigger criteria and authority are defined; rollback is tested.
+
+---
+
+## `[resilient]`
+
+**Taxon:** Lifecycle State → Continued Service Under Failure  
+**Implicit checklist:** Failure domains, redundancy, graceful degradation, retry behavior, dependency failure, and recovery have been designed and tested.  
+**Required qualifier:** Resilient to which failures and at what service level?
+
+---
+
+## `[fault-tolerant]`
+
+**Taxon:** Lifecycle State → Bounded Component Failure  
+**Implicit checklist:** Named faults do not cause unacceptable system failure; detection and isolation exist; state remains consistent.
+
+---
+
+## `[maintainable]`
+
+**Taxon:** Lifecycle State → Sustainable Change  
+**Implicit checklist:** Structure is understandable; tests catch regression; dependencies and conventions are controlled; complexity is bounded; change points are clear.
+
+---
+
+## `[supportable]`
+
+**Taxon:** Lifecycle State → Service Organization Readiness  
+**Implicit checklist:** Known issues, diagnostics, escalation, user-facing help, ownership, and support boundaries exist.
+
+---
+
+## `[scalable-to-X]`
+
+**Taxon:** Lifecycle State → Quantified Growth Capacity  
+**Implicit checklist:** Load model, bottlenecks, data volume, concurrency, cost, and performance thresholds are tested against a named target.  
+**Use when:** Scale is a measurable requirement.  
+**Not this:** “Make it scalable.”
+
+---
+
+## `[backward-compatible]`
+
+**Taxon:** Lifecycle State → Existing Consumer Preservation  
+**Implicit checklist:** Existing interfaces, data, behavior, and integrations continue to work or have a migration/deprecation path.
+
+---
+
+## `[upgrade-safe]`
+
+**Taxon:** Lifecycle State → Version Transition Safety  
+**Implicit checklist:** Migration is reversible or recoverable; state transformations are tested; compatibility windows and failure recovery are defined.
+
+---
+
+## `[deprecation-ready]`
+
+**Taxon:** Lifecycle State → Controlled Retirement  
+**Implicit checklist:** Replacement exists; usage is measured; consumers are notified; timeline and support policy are explicit; removal has rollback/exception handling.
+
+---
+
+## `[disaster-recovery-ready]`
+
+**Taxon:** Lifecycle State → Catastrophic Restoration Capability  
+**Implicit checklist:** Recovery priorities, backups, alternate infrastructure, credentials, contact paths, runbooks, exercises, and recovery objectives are defined.
+
+---
+
+# IX. Class VI — Engineering, Manufacturing, and Field States
+
+These tokens invoke physical-world handoff criteria.
+
+---
+
+## `[test-ready]`
+
+**Taxon:** Engineering State → Design-to-Test Transition  
+**Implicit checklist:** Test article/configuration, instrumentation, procedures, safety controls, acceptance criteria, data capture, calibration, and anomaly handling are ready.
+
+---
+
+## `[design-review-ready]`
+
+**Taxon:** Engineering State → Design-to-Review Transition  
+**Implicit checklist:** Requirements, architecture, trades, interfaces, risks, analyses, drawings, open items, and decision requests are organized for a named review.
+
+---
+
+## `[manufacturing-ready]`
+
+**Taxon:** Engineering State → Design-to-Production Transition  
+**Implicit checklist:** Final specifications, materials, tolerances, processes, tooling, suppliers, BOM, inspection criteria, work instructions, yield/risk, and change control are sufficiently defined.  
+**Use when:** A design must be repeatedly produced, not merely prototyped.
+
+---
+
+## `[design-transfer-ready]`
+
+**Taxon:** Engineering State → Development-to-Manufacturing Handoff  
+**Implicit checklist:** Design outputs are correctly translated into production specifications; critical characteristics, manufacturing processes, quality checks, and records are traceable.
+
+---
+
+## `[production-readiness-review]`
+
+**Taxon:** Gate Operator → Manufacturing Capability Review  
+**Implicit checklist:** Production plans, fabrication, assembly, integration, support resources, personnel, supply chain, quality controls, and risks are reviewed before production begins.  
+**Use when:** You want an assessment gate, not direct implementation.
+
+---
+
+## `[field-ready]`
+
+**Taxon:** Engineering State → Lab-to-Operating-Environment Transition  
+**Implicit checklist:** Environmental exposure, power, packaging, transport, calibration, installation, safety, operator skill, maintenance, spares, and failure recovery are addressed.
+
+---
+
+## `[installation-ready]`
+
+**Taxon:** Engineering State → Product-to-Site Transition  
+**Implicit checklist:** Site requirements, interfaces, utilities, access, mounting, configuration, safety, acceptance test, and rollback/removal are defined.
+
+---
+
+## `[commissioning-ready]`
+
+**Taxon:** Engineering State → Installed-to-Operational Transition  
+**Implicit checklist:** Preconditions, verification tests, calibration, configuration, operator training, acceptance criteria, defect process, and handover package exist.
+
+---
+
+## `[flight-ready]`
+
+**Taxon:** Engineering State → System-to-Flight Decision  
+**Implicit checklist:** Hardware, software, personnel, procedures, interfaces, anomalies, support elements, risks, and go/no-go criteria have been examined and accepted for flight.  
+**Use when:** The receiving institution actually uses a flight-readiness process.  
+**Caution:** This is a formal safety-critical state, not a metaphor for “good.”
+
+---
+
+## `[mission-ready]`
+
+**Taxon:** Engineering State → Integrated Capability Readiness  
+**Implicit checklist:** The complete mission system—including support, personnel, procedures, logistics, communications, and contingency paths—can execute the mission objective.
+
+---
+
+## `[safety-case-ready]`
+
+**Taxon:** Engineering State → Evidence-to-Safety Authority Handoff  
+**Implicit checklist:** Hazards, claims, arguments, evidence, mitigations, residual risk, assumptions, and operational constraints form a reviewable safety argument.
+
+---
+
+## `[calibration-ready]`
+
+**Taxon:** Engineering State → Instrument-to-Metrology Transition  
+**Implicit checklist:** Measurands, standards, range, uncertainty, procedure, environment, traceability, records, and out-of-tolerance handling are defined.
+
+---
+
+# X. Class VII — Data, Research, and Knowledge States
+
+---
+
+## `[FAIR]`
+
+**Taxon:** Data State → Reuse-Oriented Stewardship  
+**Implicit checklist:** Data and metadata are Findable, Accessible, Interoperable, and Reusable, with persistent identifiers, rich metadata, formal vocabularies, qualified references, licensing/provenance, and community standards where applicable.  
+**Use when:** Data must remain reusable by humans and machines beyond the originating project.
+
+---
+
+## `[machine-readable]`
+
+**Taxon:** Data State → Parseable Representation  
+**Implicit checklist:** Stable syntax, explicit structure, documented fields, valid encoding, and machine parsing without visual inference.  
+**Boundary:** A PDF can be readable to a human yet not machine-readable enough for composition.
+
+---
+
+## `[machine-actionable]`
+
+**Taxon:** Data State → Automated Use Without Human Interpretation  
+**Implicit checklist:** Semantics, identifiers, constraints, and operations are explicit enough for software to take valid action, not merely parse text.
+
+---
+
+## `[analysis-ready]`
+
+**Taxon:** Data State → Collection-to-Analysis Transition  
+**Implicit checklist:** Types, units, missing values, joins, labels, exclusions, provenance, quality checks, and analysis population are resolved.
+
+---
+
+## `[model-ready]`
+
+**Taxon:** Data State → Data-to-Model Transition  
+**Implicit checklist:** Target and features are defined; leakage, splits, imbalance, encoding, missingness, provenance, licensing, and evaluation boundaries are addressed.  
+**Required qualifier:** Name the model task.
+
+---
+
+## `[benchmark-ready]`
+
+**Taxon:** Evaluation State → Comparable Measurement  
+**Implicit checklist:** Task, dataset, metrics, baselines, environment, seeds, reporting, exclusions, and reproducibility are defined.
+
+---
+
+## `[replication-ready]`
+
+**Taxon:** Research State → Independent Re-execution  
+**Implicit checklist:** Protocol, materials, data, code, parameters, environment, deviations, and expected outcomes are sufficient for an independent team.
+
+---
+
+## `[archival-quality]`
+
+**Taxon:** Data State → Long-Term Preservation  
+**Implicit checklist:** Durable formats, metadata, checksums, provenance, rights, identifiers, retention, and migration strategy are present.
+
+---
+
+## `[provenance-complete]`
+
+**Taxon:** Data State → Origin and Transformation Trace  
+**Implicit checklist:** Sources, creators, timestamps, transformations, versions, and derivations are recorded.
+
+---
+
+## `[interoperable]`
+
+**Taxon:** Integration State → Cross-System Use  
+**Implicit checklist:** Shared formats, identifiers, semantics, protocols, error behavior, and version compatibility are defined and tested.
+
+---
+
+## `[composable]`
+
+**Taxon:** Integration State → Reusable Assembly  
+**Implicit checklist:** Clear inputs/outputs, bounded side effects, stable interfaces, independent testability, and predictable combination rules.
+
+---
+
+## `[round-trip-safe]`
+
+**Taxon:** Transformation State → No-Loss Conversion  
+**Implicit checklist:** Convert A→B→A without unacceptable loss of meaning, structure, identity, or precision; losses are explicitly bounded.
+
+---
+
+# XI. Class VIII — AI-System Boundary States
+
+---
+
+## `[grounded]`
+
+**Taxon:** AI Assurance State → Bounded Evidence Use  
+**Implicit checklist:** Answers derive from an identified corpus or tool outputs; citations or provenance are exposed; unsupported inference is separated from sourced fact.
+
+---
+
+## `[eval-ready]`
+
+**Taxon:** AI Lifecycle State → System-to-Evaluation Transition  
+**Implicit checklist:** Representative test cases, expected behavior, rubric, metrics, failure categories, traces, and version identifiers exist.
+
+---
+
+## `[regression-tested]`
+
+**Taxon:** AI Assurance State → Change Stability  
+**Implicit checklist:** Golden cases, tolerances, prompt/model/tool versions, diffing, and blocking thresholds detect behavior degradation.
+
+---
+
+## `[red-team-ready]`
+
+**Taxon:** AI Lifecycle State → System-to-Adversarial Test Transition  
+**Implicit checklist:** Threat model, attack taxonomy, test environment, logging, stop conditions, safety ownership, and remediation workflow exist.
+
+---
+
+## `[guardrailed]`
+
+**Taxon:** AI Assurance State → Enforced Behavioral Boundaries  
+**Implicit checklist:** Policies are explicit; enforcement points exist; false positives/negatives are tested; overrides and audit logs are controlled.
+
+---
+
+## `[human-in-the-loop]`
+
+**Taxon:** AI Control State → Human Decision Authority  
+**Implicit checklist:** Review points, escalation criteria, context supplied to reviewer, edit/override ability, accountability, and failure fallback are explicit.  
+**Caution:** Merely placing a confirmation button does not satisfy this token.
+
+---
+
+## `[agent-safe]`
+
+**Taxon:** AI Assurance State → Bounded Autonomous Action  
+**Implicit checklist:** Tool permissions, environment separation, approval gates, rate/cost limits, idempotency, rollback, audit logs, and prohibited actions are enforced.
+
+---
+
+## `[tool-use-safe]`
+
+**Taxon:** AI Assurance State → Controlled External Action  
+**Implicit checklist:** Tool schemas are constrained; arguments are validated; side effects are previewed; destructive actions require confirmation; retries do not duplicate effects.
+
+---
+
+## `[citation-audited]`
+
+**Taxon:** AI Assurance State → Claim Support Verification  
+**Implicit checklist:** Generated claims are mapped to sources; source relevance is checked; unsupported or contradicted statements are flagged.
+
+---
+
+## `[model-card-complete]`
+
+**Taxon:** AI Handoff State → Model-to-User/Operator Documentation  
+**Implicit checklist:** Intended use, limitations, data, evaluation, risks, ethical considerations, versions, and maintenance information are documented.
+
+---
+
+## `[prompt-regression-tested]`
+
+**Taxon:** AI Assurance State → Prompt Change Stability  
+**Implicit checklist:** Prompt versions run against a golden dataset; expected criteria are scored; regressions and edge-case failures are surfaced.
+
+---
+
+# XII. Class IX — Gate and Review Operators
+
+State tokens tell the AI **where the artifact must end**. Gate tokens tell it **how to decide whether the state was reached**.
+
+---
+
+## `[production-readiness-review]`
+
+Reviews whether a service can be responsibly operated in production.
+
+Expected dimensions:
+
+- architecture and dependencies
+- capacity and performance
+- reliability and failure modes
+- monitoring and alerts
+- security and access
+- data protection and recovery
+- deployment and rollback
+- ownership and support
+- runbooks and incident response
+- known risks and launch blockers
+
+Prompt:
+
+> “Perform a production readiness review, close every fix that can be implemented in the repository, and return only residual environment-dependent gaps.”
+
+---
+
+## `[operational-readiness-review]`
+
+Reviews whether people, procedures, tooling, and support are ready to operate the system.
+
+Prompt:
+
+> “Run an operational readiness review for a solo operator. Implement monitoring hooks, recovery procedures, owner documentation, and deployment checks.”
+
+---
+
+## `[launch-readiness-review]`
+
+Reviews product, operational, communication, capacity, and stakeholder readiness for a public launch.
+
+---
+
+## `[release-readiness-review]`
+
+Reviews whether a specific version can be released without unresolved blockers.
+
+---
+
+## `[security-review]`
+
+Reviews architecture, access, data, dependencies, attack surfaces, and remediation.
+
+---
+
+## `[accessibility-conformance-review]`
+
+Evaluates a complete user path against a named WCAG version and level, including keyboard, semantics, focus, errors, contrast, motion, and alternative content.
+
+---
+
+## `[design-review]`
+
+Reviews requirements, architecture, interfaces, trades, risks, analyses, and open decisions.
+
+---
+
+## `[test-readiness-review]`
+
+Reviews whether test articles, procedures, instrumentation, safety, criteria, and data systems are ready.
+
+---
+
+## `[flight-readiness-review]`
+
+A formal go/no-go examination of integrated flight systems, support elements, personnel, procedures, interfaces, risks, and open work.
+
+---
+
+## `[audit]`
+
+Examines claims, controls, records, and evidence against a named criterion set.
+
+---
+
+## `[red-team-review]`
+
+Assumes an adversarial or skeptical reader and deliberately searches for failure paths, unsupported claims, exploitable assumptions, and rejection reasons.
+
+---
+
+# XIII. Acceptance Manifest
+
+`[acceptance-manifest]` is the recommended companion artifact for every high-level state token.
+
+## Definition
+
+A concise table showing:
+
+| Obligation | Source token | Implementation or evidence | Status | Assumption / residual gap |
+|---|---|---|---|---|
+
+## Why it matters
+
+State tokens are powerful because they let the model infer work. That same compression can hide assumptions. The acceptance manifest exposes the inferred checklist without forcing you to micromanage it in advance.
+
+## Prompt shape
+
+> “Infer the conventional checklist implied by `production-ready` for this specific stack. Implement every repository-local item. Return an acceptance manifest with evidence paths, tests run, environment assumptions, and any residual deployment-only work.”
+
+---
+
+# XIV. Token Stacking
+
+The highest leverage comes from combining non-overlapping tokens.
+
+## Website
+
+> Treat the screenshot as the `[canonical visual contract]`. Build a `[company-homepage]` and deliver it `[production-ready]`, `[WCAG 2.2 AA-conformant]`, `[security-reviewed]`, `[observable]`, and `[handoff-ready]`. Return an `[acceptance manifest]`.
+
+## API
+
+> Treat the OpenAPI file as the `[normative specification]`. Deliver a `[production-ready]`, `[backward-compatible]`, `[observable]`, `[rate-limited]`, and `[contract-tested]` API with deployment and rollback instructions.
+
+## Research package
+
+> Turn the analysis into a `[publication-ready]`, `[reproducible]`, `[citation-audited]`, and `[FAIR]` research package. Separate source evidence from inference and include a replication manifest.
+
+## Invention disclosure
+
+> Convert these notes into a `[patent-counsel-ready]`, `[traceable]`, `[figure-complete]` invention disclosure. Do not invent novelty claims. Include open technical and inventorship questions.
+
+## Hardware design
+
+> Deliver a `[manufacturing-ready]`, `[design-transfer-ready]`, `[inspection-ready]` package for a five-unit pilot build. Include BOM, tolerances, critical characteristics, process assumptions, acceptance tests, and change-control artifacts.
+
+## AI tool
+
+> Deliver a `[production-ready]`, `[grounded]`, `[citation-audited]`, `[prompt-regression-tested]`, `[agent-safe]` tool with a golden dataset and an operator runbook.
+
+---
+
+# XV. Prompt Grammar
+
+Use this compact structure:
+
+```text
+ARTIFACT
+Build a [specific artifact token] for [domain and user].
+
+AUTHORITY
+Treat [source] as the [contract / canonical reference / normative specification].
+Preserve [locked elements].
+Resolve conflicts using [priority order].
+
+TARGET STATE
+Deliver it [production-ready / submission-ready / manufacturing-ready / etc.]
+for [named recipient, environment, or institution].
+
+ASSURANCE
+Make it [verified / validated / traceable / accessible / hardened / reproducible].
+Name the standard and version where one exists.
+
+EXECUTION
+Do not merely report gaps. Implement every fix available within the repository or provided materials.
+Ask only for information that blocks a consequential decision.
+
+EVIDENCE
+Return an acceptance manifest mapping each inferred obligation to implementation evidence,
+tests run, assumptions, and residual external dependencies.
+```
+
+---
+
+# XVI. Diagnostic Questions
+
+Before using a state token, answer:
+
+1. **What boundary is being crossed?**
+2. **Who receives the artifact?**
+3. **What can that recipient reasonably assume is complete?**
+4. **What failure would cause rejection or rework?**
+5. **Is there a named standard, venue, regulator, environment, or version?**
+6. **Which parts are locked?**
+7. **Does the token request transformation or merely review?**
+8. **What evidence proves the state?**
+
+If those answers are unknown, use:
+
+> “Infer the conventional checklist, state assumptions explicitly, and do not silently invent organization-specific requirements.”
+
+---
+
+# XVII. Failure Modes
+
+## 1. Token without environment
+
+“Production-ready” without hosting, data sensitivity, or operator model can produce a generic checklist.
+
+Fix:
+
+> “Production-ready for a static public site on Cloudflare Pages with no server-side data storage.”
+
+## 2. Token without recipient
+
+“Board-ready” can mean education, approval, oversight, or crisis response.
+
+Fix:
+
+> “Board-ready for a go/no-go investment decision.”
+
+## 3. Token used as false certification
+
+“Certified,” “compliant,” or “audit-ready” can be overclaimed.
+
+Fix:
+
+> “Prepare for WCAG conformance review; do not claim certification. Return tested criteria and residual manual checks.”
+
+## 4. Review instead of implementation
+
+Agents frequently return a report titled “Production Readiness Review” and leave defects untouched.
+
+Fix:
+
+> “Implement every repository-local remediation. The report is secondary evidence, not the deliverable.”
+
+## 5. Checklist laundering
+
+The model can produce a convincing checklist unrelated to the actual stack or institution.
+
+Fix:
+
+> “Tie each item to a file, test, runtime behavior, named requirement, or explicit assumption.”
+
+## 6. Over-stacking
+
+Too many broad tokens can create contradictory work or uncontrolled scope.
+
+Fix:
+
+Use one token from each layer:
+
+- one authority token
+- one main readiness/handoff token
+- two or three assurance/lifecycle tokens
+- one evidence artifact
+
+## 7. Metaphorical use of formal safety terms
+
+“Flight-ready” or “certified” used as style language destroys precision.
+
+Fix:
+
+Reserve formal tokens for their actual domain.
+
+---
+
+# XVIII. Upgrade Map
+
+```text
+use this image as inspiration
+→ treat this image as the canonical visual contract
+
+finish the site
+→ make the site production-ready for [hosting model]
+
+make it accessible
+→ make the complete user paths WCAG 2.2 AA-conformant
+
+make it secure
+→ threat-model it, apply [named hardening baseline], and return residual risks
+
+write the paper
+→ produce a camera-ready package for [venue/year]
+
+clean up the data
+→ make the dataset analysis-ready, provenance-complete, and FAIR
+
+document the invention
+→ prepare a patent-counsel-ready disclosure packet
+
+make the design buildable
+→ deliver a manufacturing-ready, design-transfer-ready package
+
+prepare for launch
+→ perform a launch-readiness review and close all repository-local blockers
+
+make it maintainable
+→ make it handoff-ready and maintainer-ready for [recipient skill level]
+
+test the AI
+→ make it eval-ready with a golden dataset and prompt regression suite
+
+make it reliable
+→ make it observable, recoverable, rollback-ready, and on-call-ready
+```
+
+---
+
+# XIX. Highest-Leverage Boundary-State Tokens
+
+## Authority
+
+`[contract]`  
+`[canonical-reference]`  
+`[normative-specification]`  
+`[single-source-of-truth]`  
+`[golden-master]`  
+`[baseline]`
+
+## Completion and release
+
+`[Definition-of-Done]`  
+`[production-ready]`  
+`[operationally-ready]`  
+`[launch-ready]`  
+`[release-ready]`  
+`[deployment-ready]`  
+`[turnkey]`
+
+## Handoff
+
+`[handoff-ready]`  
+`[camera-ready]`  
+`[submission-ready]`  
+`[reviewer-ready]`  
+`[board-ready]`  
+`[diligence-ready]`  
+`[counsel-ready]`  
+`[audit-ready]`  
+`[manufacturing-ready]`
+
+## Assurance
+
+`[verified]`  
+`[validated]`  
+`[fit-for-purpose]`  
+`[spec-conformant]`  
+`[WCAG-2.2-AA-conformant]`  
+`[CIS-hardened]`  
+`[traceable]`  
+`[reproducible]`  
+`[citation-audited]`
+
+## Lifecycle
+
+`[observable]`  
+`[on-call-ready]`  
+`[recoverable]`  
+`[rollback-ready]`  
+`[maintainable]`  
+`[supportable]`  
+`[backward-compatible]`
+
+## Data and AI
+
+`[FAIR]`  
+`[machine-actionable]`  
+`[analysis-ready]`  
+`[benchmark-ready]`  
+`[grounded]`  
+`[eval-ready]`  
+`[regression-tested]`  
+`[agent-safe]`
+
+---
+
+# XX. Discovery Rule
+
+To find new boundary-state tokens in any profession, look at the language used where responsibility changes hands.
+
+Search for:
+
+- `___ readiness review`
+- `___ ready checklist`
+- `final submission requirements`
+- `acceptance criteria`
+- `entrance and success criteria`
+- `handoff checklist`
+- `release gate`
+- `design transfer`
+- `conformance requirements`
+- `qualification protocol`
+- `certification basis`
+- `definition of done`
+- `go/no-go review`
+
+The best tokens usually appear at one of these transitions:
+
+```text
+designer → implementer
+developer → operator
+author → publisher
+inventor → counsel
+researcher → reviewer
+seller → diligence team
+engineer → manufacturing
+manufacturer → regulator
+laboratory → field
+system → mission
+data producer → downstream machine
+model builder → evaluator
+team → auditor
+```
+
+That is the general mechanism:
+
+> **The receiving institution has already defined what “complete” means. The token names that state and lets the AI reconstruct the checklist.**
+
+---
+
+# XXI. Final Rule
+
+Artifact tokens specify topology.
+
+Behavior tokens specify internal logic.
+
+Authority tokens specify what governs.
+
+Boundary-state tokens specify what must be true before responsibility can transfer.
+
+Gate tokens specify how readiness is judged.
+
+Evidence tokens prove the work was actually completed.
+
+The highest-control prompt is therefore not a long recipe. It is a compact declaration of:
+
+```text
+WHAT TO BUILD
++ WHAT GOVERNS IT
++ WHO RECEIVES IT
++ WHAT ACCEPTED STATE IT MUST REACH
++ HOW COMPLETION WILL BE PROVEN
+```
+
+That is the semantic control surface behind “treat this image as a contract” and “make the site production-ready.”

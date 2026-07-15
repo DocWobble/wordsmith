@@ -1,0 +1,2736 @@
+Bro, this is a strong framing. Here’s the taxonomy as a reusable coding-AI token manual: not a glossary, not “components,” but high-density semantic attractors for things that can be generated, previewed, evaluated, and improved in isolation. 🧬
+
+Isolated Functional Token Manual
+
+Qualification Rule
+
+A token qualifies when it has all four properties:
+
+It can be demoed alone.
+Its isolated demo reveals its complete purpose.
+A coding AI can generate a useful working mockup from behavior and appearance alone.
+There is enough design space that prompting it explicitly improves the result.
+
+Excluded by default: buttons, dropdowns, toggles, raw inputs, endpoints, webhooks, background workers, database tables, auth tokens, queues, schemas, middleware, SDK wrappers, and other primitives or invisible infrastructure.
+
+⸻
+
+Kingdom: Isolated Functional Artifacts
+
+Class I: Presentation Surfaces
+
+These tokens package meaning, persuasion, orientation, or credibility into a self-contained visual surface.
+
+⸻
+
+[hero]
+
+Taxon: Presentation Surface → Primary Framing Unit
+Demo Signature: Large headline, supporting copy, primary action, secondary proof or visual.
+Isolated Function: Establishes what the product/page/tool is and why the user should care.
+Design Levers: Tone, hierarchy, call-to-action strategy, visual metaphor, proof density, conversion pressure.
+Variants: [saas-hero], [portfolio-hero], [product-hero], [app-hero], [ai-tool-hero].
+Not This: [banner], [header], [navbar].
+
+Use when the first screen must encode the whole value proposition.
+
+⸻
+
+[landing-page]
+
+Taxon: Presentation Surface → Conversion Artifact
+Demo Signature: Hero, benefit sections, proof, workflow explanation, CTA path.
+Isolated Function: Converts a visitor from unknown context into informed action.
+Design Levers: Narrative order, credibility, offer framing, objections, CTA placement, visual rhythm.
+Variants: [waitlist-landing-page], [launch-page], [campaign-page], [lead-gen-page].
+Not This: [website], [homepage], [hero].
+
+Use when the artifact is a persuasion funnel, not merely a screen.
+
+⸻
+
+[homepage]
+
+Taxon: Presentation Surface → Orientation Hub
+Demo Signature: Brand intro, navigational routes, audience segmentation, featured content.
+Isolated Function: Gives users a map of what exists and where to go next.
+Design Levers: Audience routing, content hierarchy, trust signals, density, entry-point clarity.
+Variants: [company-homepage], [product-homepage], [platform-homepage], [agency-homepage].
+Not This: [landing-page].
+
+Use when multiple destinations matter more than one conversion.
+
+⸻
+
+[pricing-page]
+
+Taxon: Presentation Surface → Offer Comparison Surface
+Demo Signature: Plan cards, feature comparison, billing toggle, FAQ, upgrade CTA.
+Isolated Function: Helps users choose a purchase tier.
+Design Levers: Plan naming, anchoring, feature grouping, friction reduction, enterprise path.
+Variants: [saas-pricing-page], [usage-pricing-page], [seat-pricing-page], [freemium-pricing-page].
+Not This: [checkout-flow], [comparison-table].
+
+Use when price architecture is part of the product experience.
+
+⸻
+
+[product-tour]
+
+Taxon: Presentation Surface → Guided Demonstration
+Demo Signature: Step-by-step highlights, screenshots or panels, feature callouts, progress.
+Isolated Function: Shows what a product does without requiring live product access.
+Design Levers: Sequence, interactivity, fidelity, guided vs free exploration, explanation depth.
+Variants: [interactive-product-tour], [feature-tour], [onboarding-tour].
+Not This: [wizard], [carousel].
+
+Use when the user needs to understand software before using it.
+
+⸻
+
+[case-study]
+
+Taxon: Presentation Surface → Proof Artifact
+Demo Signature: Problem, intervention, measurable outcome, customer context, visuals.
+Isolated Function: Demonstrates credibility through an applied example.
+Design Levers: Evidence density, narrative arc, metrics, before/after contrast, stakeholder framing.
+Variants: [customer-case-study], [portfolio-case-study], [technical-case-study].
+Not This: [testimonial-card].
+
+Use when trust depends on demonstrated outcomes.
+
+⸻
+
+[comparison-page]
+
+Taxon: Presentation Surface → Decision Aid
+Demo Signature: Side-by-side alternatives, criteria, tradeoffs, recommendation framing.
+Isolated Function: Helps users decide between options.
+Design Levers: Criteria selection, bias transparency, scoring, feature grouping, summary verdict.
+Variants: [competitor-comparison-page], [plan-comparison-page], [tool-comparison-page].
+Not This: [pricing-page], [table].
+
+Use when selection logic matters more than raw feature display.
+
+⸻
+
+Class II: Guided Flow Tokens
+
+These tokens actively move a user through a sequence toward completion.
+
+⸻
+
+[wizard]
+
+Taxon: Guided Flow → Sequential Completion System
+Demo Signature: Steps, progress indicator, validation, branching or summary, completion action.
+Isolated Function: Guides a user through a multi-step task that would be hard as one form.
+Design Levers: Step boundaries, branching, validation timing, autosave, review screen, recovery paths.
+Variants: [setup-wizard], [configuration-wizard], [application-wizard], [troubleshooting-wizard].
+Not This: [form], [tabs], [accordion].
+
+Use when the interface should actively guide the user through itself.
+
+⸻
+
+[onboarding-flow]
+
+Taxon: Guided Flow → Initial Activation System
+Demo Signature: Welcome, user goal capture, setup steps, personalization, first success state.
+Isolated Function: Converts a new user into an activated user.
+Design Levers: Friction, personalization, defaults, progress feedback, empty-state replacement.
+Variants: [app-onboarding-flow], [team-onboarding-flow], [creator-onboarding-flow].
+Not This: [product-tour], [signup-form].
+
+Use when the goal is not registration, but readiness.
+
+⸻
+
+[intake-flow]
+
+Taxon: Guided Flow → Structured Input Capture
+Demo Signature: Question sequence, conditional fields, context-aware help, review screen.
+Isolated Function: Captures complex user information without overwhelming the user.
+Design Levers: Question order, branching logic, explanation, input constraints, review/edit path.
+Variants: [client-intake-flow], [medical-intake-flow], [project-intake-flow], [legal-intake-flow].
+Not This: [form].
+
+Use when raw inputs need sequencing, framing, and adaptive structure.
+
+⸻
+
+[assessment]
+
+Taxon: Guided Flow → Evaluation Instrument
+Demo Signature: Questions/tasks, scoring logic, result page, recommendations.
+Isolated Function: Evaluates a user, object, system, or situation and returns an interpretable result.
+Design Levers: Scoring model, feedback tone, granularity, confidence display, next steps.
+Variants: [readiness-assessment], [risk-assessment], [skills-assessment], [maturity-assessment].
+Not This: [survey], [quiz].
+
+Use when the output is judgment, not just collected answers.
+
+⸻
+
+[quiz]
+
+Taxon: Guided Flow → Interactive Knowledge Check
+Demo Signature: Questions, answers, feedback, score/result.
+Isolated Function: Tests or entertains through structured question-response interaction.
+Design Levers: Difficulty, feedback immediacy, scoring, pacing, result categories.
+Variants: [personality-quiz], [knowledge-quiz], [placement-quiz], [diagnostic-quiz].
+Not This: [assessment] when consequences are serious.
+
+Use when engagement and response feedback are central.
+
+⸻
+
+[survey]
+
+Taxon: Guided Flow → Opinion/Data Collection Artifact
+Demo Signature: Question set, response controls, progress, submission confirmation.
+Isolated Function: Collects structured responses from a participant.
+Design Levers: Bias control, question ordering, anonymity cues, progress, completion incentive.
+Variants: [feedback-survey], [research-survey], [nps-survey], [employee-survey].
+Not This: [form], [assessment].
+
+Use when the user’s answers are the output.
+
+⸻
+
+[calculator]
+
+Taxon: Guided Flow → Computation Interface
+Demo Signature: Inputs, formula/result, assumptions, explanation, reset/export.
+Isolated Function: Converts user-provided values into computed output.
+Design Levers: Formula transparency, defaults, sensitivity, units, scenario comparison.
+Variants: [roi-calculator], [loan-calculator], [pricing-calculator], [carbon-calculator].
+Not This: [input-group].
+
+Use when calculation is the product.
+
+⸻
+
+[configurator]
+
+Taxon: Guided Flow → Option Assembly Tool
+Demo Signature: Selectable options, live preview, constraints, price/spec summary.
+Isolated Function: Lets users assemble a valid customized thing.
+Design Levers: Constraint handling, preview fidelity, dependency logic, recommendation defaults.
+Variants: [product-configurator], [pc-configurator], [plan-configurator], [workflow-configurator].
+Not This: [dropdown], [filter-panel].
+
+Use when choices alter the resulting object.
+
+⸻
+
+[quote-builder]
+
+Taxon: Guided Flow → Commercial Estimation Tool
+Demo Signature: Inputs, line items, estimate, assumptions, export/send action.
+Isolated Function: Produces a structured price estimate from user/project parameters.
+Design Levers: Pricing transparency, uncertainty ranges, upsells, editable assumptions, PDF/export.
+Variants: [service-quote-builder], [insurance-quote-builder], [freight-quote-builder].
+Not This: [pricing-page].
+
+Use when the output is a quote-like artifact.
+
+⸻
+
+[checkout-flow]
+
+Taxon: Guided Flow → Transaction Completion System
+Demo Signature: Cart review, shipping/payment, confirmation, error handling.
+Isolated Function: Completes a purchase transaction.
+Design Levers: Trust, step count, payment feedback, address handling, recovery, confirmation detail.
+Variants: [ecommerce-checkout-flow], [subscription-checkout-flow], [donation-checkout-flow].
+Not This: [cart], [payment-form].
+
+Use when purchase completion itself is the artifact.
+
+⸻
+
+[booking-flow]
+
+Taxon: Guided Flow → Availability Commitment System
+Demo Signature: Service/resource selection, calendar availability, user details, confirmation.
+Isolated Function: Reserves time, space, or capacity.
+Design Levers: Calendar density, timezone handling, conflict prevention, reminders, cancellation UX.
+Variants: [appointment-booking-flow], [reservation-flow], [rental-booking-flow].
+Not This: [calendar].
+
+Use when the system turns intent into a scheduled commitment.
+
+⸻
+
+[troubleshooter]
+
+Taxon: Guided Flow → Diagnostic Resolution System
+Demo Signature: Symptom selection, branching questions, probable cause, recommended fix.
+Isolated Function: Guides a user from problem symptoms to likely resolution.
+Design Levers: Branching depth, confidence, fallback, urgency escalation, explanation style.
+Variants: [support-troubleshooter], [device-troubleshooter], [network-troubleshooter].
+Not This: [faq], [search].
+
+Use when the interface must narrow a problem space.
+
+⸻
+
+Class III: Discovery and Retrieval Tokens
+
+These tokens help users find, filter, compare, or select from a collection.
+
+⸻
+
+[search-engine]
+
+Taxon: Discovery → Query Retrieval System
+Demo Signature: Search box, results list, ranking, snippets, filters, empty states.
+Isolated Function: Returns relevant results for a user query.
+Design Levers: Ranking logic, result cards, facets, typo handling, highlighting, recency, relevance explanation.
+Variants: [site-search-engine], [document-search-engine], [semantic-search-engine], [product-search-engine].
+Not This: [search-input].
+
+Use when retrieval behavior is the functional center.
+
+⸻
+
+[faceted-browser]
+
+Taxon: Discovery → Filtered Collection Explorer
+Demo Signature: Item grid/list, facet controls, result count, sort, active filters.
+Isolated Function: Lets users narrow a collection by structured attributes.
+Design Levers: Facet taxonomy, filter interaction, sort logic, density, URL state, zero-result recovery.
+Variants: [product-browser], [dataset-browser], [job-browser], [resource-browser].
+Not This: [filter-sidebar].
+
+Use when browsing plus narrowing is the whole interaction.
+
+⸻
+
+[catalog]
+
+Taxon: Discovery → Curated Collection Surface
+Demo Signature: Categories, item cards, search/browse, details, metadata.
+Isolated Function: Presents an organized set of things for discovery and selection.
+Design Levers: Category model, card schema, metadata density, visual hierarchy, detail drilldown.
+Variants: [product-catalog], [service-catalog], [model-catalog], [asset-catalog].
+Not This: [grid].
+
+Use when the collection has durable structure.
+
+⸻
+
+[directory]
+
+Taxon: Discovery → Entity Lookup Surface
+Demo Signature: People/org/resource listings, filters, profiles, contact/action routes.
+Isolated Function: Helps users find a known or suitable entity.
+Design Levers: Identity fields, trust signals, location, specialization, availability, ranking.
+Variants: [staff-directory], [provider-directory], [vendor-directory], [member-directory].
+Not This: [list].
+
+Use when each result represents an entity with identity.
+
+⸻
+
+[marketplace]
+
+Taxon: Discovery → Multi-Party Exchange Surface
+Demo Signature: Listings, seller/provider profiles, search, filters, transaction or inquiry path.
+Isolated Function: Connects demand with supply.
+Design Levers: Trust, comparison, listing quality, reputation, availability, fees, dispute cues.
+Variants: [service-marketplace], [creator-marketplace], [template-marketplace], [rental-marketplace].
+Not This: [catalog] unless multiple providers matter.
+
+Use when the source/provider side is part of the experience.
+
+⸻
+
+[recommendation-engine]
+
+Taxon: Discovery → Preference-Based Suggestion System
+Demo Signature: Inputs or behavior, recommended items, rationale, feedback controls.
+Isolated Function: Suggests likely useful options from a possibility space.
+Design Levers: Explanation, personalization, diversity, confidence, cold start, feedback loop.
+Variants: [content-recommendation-engine], [product-recommendation-engine], [next-best-action-engine].
+Not This: [sort].
+
+Use when ranking reflects inferred user fit.
+
+⸻
+
+[matching-engine]
+
+Taxon: Discovery → Compatibility System
+Demo Signature: Profiles/requirements, matches, match score, rationale, compare/action.
+Isolated Function: Pairs entities based on compatibility.
+Design Levers: Match criteria, weighting, transparency, dealbreakers, bidirectional fit.
+Variants: [job-matching-engine], [mentor-matching-engine], [vendor-matching-engine], [dating-matching-engine].
+Not This: [recommendation-engine] when two-sided fit is required.
+
+Use when both sides impose constraints.
+
+⸻
+
+[product-finder]
+
+Taxon: Discovery → Guided Selection Assistant
+Demo Signature: Needs capture, narrowed recommendations, comparison, rationale.
+Isolated Function: Helps users choose a product without knowing the catalog.
+Design Levers: Question strategy, recommendation logic, comparison criteria, confidence, fallback.
+Variants: [laptop-finder], [plan-finder], [gift-finder], [software-finder].
+Not This: [faceted-browser].
+
+Use when users know their needs better than product names.
+
+⸻
+
+[resource-finder]
+
+Taxon: Discovery → Need-to-Resource Mapper
+Demo Signature: User need/location/context, eligible resources, next steps.
+Isolated Function: Maps a user situation to relevant support/resources.
+Design Levers: Eligibility, urgency, location, accessibility, trust, referral actions.
+Variants: [benefits-finder], [grant-finder], [support-resource-finder].
+Not This: [directory].
+
+Use when matching depends on user circumstances.
+
+⸻
+
+[map-explorer]
+
+Taxon: Discovery → Spatial Exploration Surface
+Demo Signature: Map, pins/regions, filters, details panel, spatial search.
+Isolated Function: Lets users understand and select things by location.
+Design Levers: Clustering, viewport behavior, location metadata, route/action affordances.
+Variants: [real-estate-map-explorer], [store-locator], [incident-map], [travel-map-explorer].
+Not This: [map-widget].
+
+Use when space is not decoration but logic.
+
+⸻
+
+[timeline-explorer]
+
+Taxon: Discovery → Temporal Exploration Surface
+Demo Signature: Chronological events, filters, detail cards, zoom/range controls.
+Isolated Function: Lets users understand events over time.
+Design Levers: Granularity, grouping, causal annotation, comparison, density, milestones.
+Variants: [project-timeline-explorer], [history-timeline], [audit-timeline], [medical-timeline].
+Not This: [date-picker].
+
+Use when time order carries meaning.
+
+⸻
+
+Class IV: Data Comprehension Tokens
+
+These tokens convert data into visibility, judgment, or action.
+
+⸻
+
+[dashboard]
+
+Taxon: Data Comprehension → Operational Overview
+Demo Signature: KPIs, charts, recent activity, filters, status summaries.
+Isolated Function: Gives a user situational awareness over a domain.
+Design Levers: KPI choice, grouping, alert hierarchy, chart selection, drilldown paths, refresh behavior.
+Variants: [executive-dashboard], [sales-dashboard], [ops-dashboard], [product-dashboard].
+Not This: [chart], [metric-card].
+
+Use when the whole state of a system must be legible at a glance.
+
+⸻
+
+[analytics-workbench]
+
+Taxon: Data Comprehension → Investigative Analysis Tool
+Demo Signature: Dataset selector, filters, charts, breakdowns, saved views, drilldowns.
+Isolated Function: Lets users ask and answer analytical questions.
+Design Levers: Query flexibility, visualization grammar, segmentation, export, comparison, annotation.
+Variants: [growth-analytics-workbench], [marketing-analytics-workbench], [finance-analytics-workbench].
+Not This: [dashboard].
+
+Use when exploration matters more than monitoring.
+
+⸻
+
+[report]
+
+Taxon: Data Comprehension → Structured Explanation Artifact
+Demo Signature: Summary, sections, charts/tables, findings, recommendations.
+Isolated Function: Communicates an interpretation of data or status.
+Design Levers: Narrative, evidence hierarchy, print/export layout, executive summary, appendix.
+Variants: [audit-report], [performance-report], [research-report], [status-report].
+Not This: [dashboard].
+
+Use when the output should read like a deliverable.
+
+⸻
+
+[scorecard]
+
+Taxon: Data Comprehension → Comparative Evaluation Surface
+Demo Signature: Criteria, scores, grades, thresholds, status indicators.
+Isolated Function: Evaluates performance against a rubric.
+Design Levers: Rubric design, weighting, pass/fail logic, explanation, trend comparison.
+Variants: [vendor-scorecard], [seo-scorecard], [health-scorecard], [compliance-scorecard].
+Not This: [rating-widget].
+
+Use when judgment needs structure.
+
+⸻
+
+[monitoring-console]
+
+Taxon: Data Comprehension → Live State Observer
+Demo Signature: System status, alerts, logs/events, charts, incident indicators.
+Isolated Function: Shows whether a system is healthy right now.
+Design Levers: Severity hierarchy, noise control, live updates, drilldowns, acknowledgement flows.
+Variants: [uptime-monitoring-console], [iot-monitoring-console], [security-monitoring-console].
+Not This: [dashboard] when time-critical status dominates.
+
+Use when current operational health is the core concern.
+
+⸻
+
+[incident-console]
+
+Taxon: Data Comprehension → Crisis Coordination Surface
+Demo Signature: Incident status, timeline, affected services, roles, actions, communications.
+Isolated Function: Helps users coordinate response to an active problem.
+Design Levers: Severity, ownership, timeline clarity, action tracking, escalation, postmortem capture.
+Variants: [security-incident-console], [ops-incident-console], [outage-console].
+Not This: [monitoring-console].
+
+Use when monitoring has escalated into response.
+
+⸻
+
+[data-explorer]
+
+Taxon: Data Comprehension → Dataset Inspection Tool
+Demo Signature: Table/grid, schema, filters, preview, summary stats, export.
+Isolated Function: Lets users inspect and understand raw or semi-raw data.
+Design Levers: Column handling, profiling, filtering, sample size, null/error visibility.
+Variants: [csv-data-explorer], [database-data-explorer], [event-data-explorer].
+Not This: [table].
+
+Use when the user must inspect data as data.
+
+⸻
+
+[table-workbench]
+
+Taxon: Data Comprehension → Manipulable Tabular Workspace
+Demo Signature: Editable grid, sorting, filtering, formulas or derived columns, import/export.
+Isolated Function: Lets users work directly with rows and columns.
+Design Levers: Editing model, validation, formulas, bulk actions, frozen columns, history.
+Variants: [spreadsheet-workbench], [inventory-table-workbench], [crm-table-workbench].
+Not This: [table].
+
+Use when the table is a workspace, not a display.
+
+⸻
+
+[forecast-viewer]
+
+Taxon: Data Comprehension → Future-State Projection Surface
+Demo Signature: Historical trend, projected range, assumptions, scenarios.
+Isolated Function: Shows likely future outcomes from current or modeled data.
+Design Levers: Confidence intervals, scenario controls, assumptions, comparison, caveats.
+Variants: [sales-forecast-viewer], [demand-forecast-viewer], [cashflow-forecast-viewer].
+Not This: [line-chart].
+
+Use when the artifact’s meaning depends on projection.
+
+⸻
+
+[funnel-analysis]
+
+Taxon: Data Comprehension → Stage Conversion Analyzer
+Demo Signature: Sequential stages, drop-offs, conversion rates, segment filters.
+Isolated Function: Shows where users/items fail to progress.
+Design Levers: Stage definitions, segment comparison, attribution, time windows, recommendations.
+Variants: [sales-funnel-analysis], [signup-funnel-analysis], [checkout-funnel-analysis].
+Not This: [bar-chart].
+
+Use when progression and loss between stages matter.
+
+⸻
+
+[cohort-analysis]
+
+Taxon: Data Comprehension → Group-over-Time Analyzer
+Demo Signature: Cohort table/heatmap, retention or behavior curves, filters.
+Isolated Function: Compares groups created at different times or by shared traits.
+Design Levers: Cohort definition, metric choice, visualization, normalization, comparison.
+Variants: [retention-cohort-analysis], [revenue-cohort-analysis], [learning-cohort-analysis].
+Not This: [analytics-chart].
+
+Use when time-indexed group behavior matters.
+
+⸻
+
+Class V: Creation and Manipulation Tokens
+
+These tokens let users produce, edit, assemble, or transform artifacts.
+
+⸻
+
+[editor]
+
+Taxon: Creation Tool → Direct Manipulation Workspace
+Demo Signature: Editable content area, toolbar/actions, preview/state, save/export.
+Isolated Function: Lets a user create or modify an artifact.
+Design Levers: Editing model, formatting tools, preview, versioning, shortcuts, validation.
+Variants: [text-editor], [image-editor], [document-editor], [code-editor], [profile-editor].
+Not This: [textarea].
+
+Use when editing behavior is central, not incidental.
+
+⸻
+
+[composer]
+
+Taxon: Creation Tool → Structured Drafting Workspace
+Demo Signature: Prompt/inputs, draft area, suggestions, preview, send/export action.
+Isolated Function: Helps users assemble communicative output.
+Design Levers: Tone controls, templates, AI assistance, audience targeting, revision loop.
+Variants: [email-composer], [post-composer], [proposal-composer], [message-composer].
+Not This: [text-field].
+
+Use when the artifact is authored communication.
+
+⸻
+
+[builder]
+
+Taxon: Creation Tool → Modular Assembly System
+Demo Signature: Component palette, canvas/config panel, preview, save/export.
+Isolated Function: Lets users construct an object from parts.
+Design Levers: Part taxonomy, constraints, preview fidelity, drag/drop, templates, validation.
+Variants: [page-builder], [app-builder], [workflow-builder], [form-builder], [report-builder].
+Not This: [editor] when structure is not modular.
+
+Use when creation happens by assembly.
+
+⸻
+
+[designer]
+
+Taxon: Creation Tool → Visual Composition System
+Demo Signature: Canvas, style controls, layers/elements, preview/export.
+Isolated Function: Lets users visually design an artifact.
+Design Levers: Layout system, constraints, snapping, themes, assets, responsive behavior.
+Variants: [logo-designer], [layout-designer], [email-designer], [theme-designer].
+Not This: [canvas] alone.
+
+Use when aesthetic control is part of the function.
+
+⸻
+
+[diagram-editor]
+
+Taxon: Creation Tool → Relationship Modeling Workspace
+Demo Signature: Nodes, edges, labels, layout controls, inspector, export.
+Isolated Function: Lets users create and edit relationship diagrams.
+Design Levers: Node types, edge semantics, auto-layout, grouping, validation, collaboration.
+Variants: [flowchart-editor], [mind-map-editor], [architecture-diagram-editor], [org-chart-editor].
+Not This: [diagram].
+
+Use when relationships must be constructed, not merely shown.
+
+⸻
+
+[workflow-builder]
+
+Taxon: Creation Tool → Process Automation Designer
+Demo Signature: Trigger, steps, conditions, branches, test/run preview.
+Isolated Function: Lets users define a process or automation flow.
+Design Levers: Trigger model, branching, error paths, validation, test data, execution trace.
+Variants: [automation-builder], [approval-workflow-builder], [etl-workflow-builder].
+Not This: [flowchart-editor].
+
+Use when the diagram implies executable behavior.
+
+⸻
+
+[query-builder]
+
+Taxon: Creation Tool → Search/Logic Construction Interface
+Demo Signature: Fields, operators, conditions, previewed results or generated query.
+Isolated Function: Lets users construct valid queries without writing syntax.
+Design Levers: Operator set, nesting, validation, natural language, preview, saved queries.
+Variants: [sql-query-builder], [search-query-builder], [segment-query-builder].
+Not This: [filter-panel].
+
+Use when logic construction is the task.
+
+⸻
+
+[form-builder]
+
+Taxon: Creation Tool → Input Schema Designer
+Demo Signature: Field palette, form canvas, validation rules, preview, publish/export.
+Isolated Function: Lets users create a form-like artifact.
+Design Levers: Field types, conditional logic, validation, layout, templates, response mapping.
+Variants: [survey-builder], [intake-form-builder], [application-form-builder].
+Not This: [form].
+
+Use when the user creates the input surface.
+
+⸻
+
+[schema-builder]
+
+Taxon: Creation Tool → Data Shape Designer
+Demo Signature: Entity/field editor, types, relationships, validation, preview data.
+Isolated Function: Lets users define structured data models.
+Design Levers: Type system, relationships, constraints, examples, migration/export.
+Variants: [database-schema-builder], [json-schema-builder], [api-schema-builder].
+Not This: [schema].
+
+Use when the structure itself is the artifact.
+
+⸻
+
+[chart-builder]
+
+Taxon: Creation Tool → Visualization Construction Interface
+Demo Signature: Data source, chart type, mappings, preview, style/export controls.
+Isolated Function: Lets users construct a chart from data.
+Design Levers: Mapping UX, chart recommendations, formatting, aggregation, annotations.
+Variants: [dashboard-chart-builder], [report-chart-builder], [embedded-chart-builder].
+Not This: [chart].
+
+Use when visualization design is user-controlled.
+
+⸻
+
+[template-studio]
+
+Taxon: Creation Tool → Reusable Artifact Factory
+Demo Signature: Template library, editor, variables, preview, generated outputs.
+Isolated Function: Lets users create reusable patterns for future generation.
+Design Levers: Variable syntax, preview data, versioning, categories, examples.
+Variants: [email-template-studio], [document-template-studio], [prompt-template-studio].
+Not This: [template-list].
+
+Use when repeatable generation is the goal.
+
+⸻
+
+[playground]
+
+Taxon: Creation Tool → Interactive Experiment Surface
+Demo Signature: Inputs, configurable parameters, live output, examples, reset/share.
+Isolated Function: Lets users experiment with a system’s behavior.
+Design Levers: Parameter exposure, examples, output comparison, latency feedback, reproducibility.
+Variants: [api-playground], [ai-playground], [css-playground], [algorithm-playground].
+Not This: [demo].
+
+Use when trying things is the primary workflow.
+
+⸻
+
+[sandbox]
+
+Taxon: Creation Tool → Safe Execution Environment
+Demo Signature: Editable inputs/code/config, run action, output/logs, reset/isolation.
+Isolated Function: Lets users safely test behavior without affecting production.
+Design Levers: Execution feedback, state reset, examples, error display, environment controls.
+Variants: [code-sandbox], [integration-sandbox], [simulation-sandbox].
+Not This: [playground] when execution isolation matters.
+
+Use when experimentation needs containment.
+
+⸻
+
+Class VI: Intelligence and Processing Tokens
+
+These tokens transform, infer, classify, generate, or decide.
+
+⸻
+
+[classifier]
+
+Taxon: Intelligence → Category Assignment System
+Demo Signature: Input sample, predicted class, confidence, explanation, examples.
+Isolated Function: Assigns inputs to categories.
+Design Levers: Label taxonomy, confidence display, uncertainty handling, examples, correction loop.
+Variants: [text-classifier], [image-classifier], [ticket-classifier], [intent-classifier].
+Not This: [tag], [dropdown].
+
+Use when the system’s job is to decide “what kind is this?”
+
+⸻
+
+[extractor]
+
+Taxon: Intelligence → Structured Data Recovery System
+Demo Signature: Raw input, extracted fields, confidence/errors, editable output.
+Isolated Function: Converts unstructured or semi-structured input into structured data.
+Design Levers: Field schema, confidence, highlighting, correction, validation, export.
+Variants: [invoice-extractor], [resume-extractor], [contract-extractor], [receipt-extractor].
+Not This: [parser] when invisible.
+
+Use when the visible value is turning mess into fields.
+
+⸻
+
+[summarizer]
+
+Taxon: Intelligence → Compression System
+Demo Signature: Long input, summary output, controls for length/tone/focus.
+Isolated Function: Produces a shorter representation of information.
+Design Levers: Length, audience, extractive vs abstractive, citations, key points, omissions.
+Variants: [document-summarizer], [meeting-summarizer], [article-summarizer].
+Not This: [text-area].
+
+Use when controlled condensation is the function.
+
+⸻
+
+[generator]
+
+Taxon: Intelligence → Output Synthesis System
+Demo Signature: Prompt/constraints, generated output, variants, regenerate/refine actions.
+Isolated Function: Produces new content from user intent.
+Design Levers: Constraint capture, variation, edit loop, quality controls, style, grounding.
+Variants: [copy-generator], [image-prompt-generator], [lesson-generator], [proposal-generator].
+Not This: [template].
+
+Use when the system creates rather than retrieves.
+
+⸻
+
+[translator]
+
+Taxon: Intelligence → Meaning Transfer System
+Demo Signature: Source input, target output, language/style controls, alternatives.
+Isolated Function: Converts content from one language/format/register to another.
+Design Levers: Formality, domain vocabulary, side-by-side view, glossary, confidence.
+Variants: [language-translator], [tone-translator], [code-translator], [format-translator].
+Not This: [replace-function].
+
+Use when preserving meaning across representation is central.
+
+⸻
+
+[semantic-search]
+
+Taxon: Intelligence → Meaning-Based Retrieval System
+Demo Signature: Natural-language query, conceptually related results, rationale/snippets.
+Isolated Function: Retrieves by meaning rather than literal terms.
+Design Levers: Embedding behavior, ranking explanation, chunk display, filters, query rewriting.
+Variants: [document-semantic-search], [knowledge-base-semantic-search], [image-semantic-search].
+Not This: [search-input].
+
+Use when exact keyword match is insufficient.
+
+⸻
+
+[rag-chat]
+
+Taxon: Intelligence → Grounded Conversational Retrieval System
+Demo Signature: Chat input, answer, cited/source-backed context, follow-ups.
+Isolated Function: Answers questions using a bounded knowledge source.
+Design Levers: Source display, refusal behavior, retrieval transparency, memory, answer style.
+Variants: [docs-rag-chat], [policy-rag-chat], [research-rag-chat], [support-rag-chat].
+Not This: [chatbot] without grounding.
+
+Use when answers must be tied to a source corpus.
+
+⸻
+
+[inference-engine]
+
+Taxon: Intelligence → Rule/Model-Based Conclusion System
+Demo Signature: Inputs/facts, reasoning path or model output, conclusion, confidence.
+Isolated Function: Produces a conclusion from supplied evidence or variables.
+Design Levers: Explainability, rule visibility, uncertainty, overrides, sensitivity.
+Variants: [eligibility-inference-engine], [diagnostic-inference-engine], [risk-inference-engine].
+Not This: [function].
+
+Use when the output is a derived judgment.
+
+⸻
+
+[agent]
+
+Taxon: Intelligence → Goal-Directed Executor
+Demo Signature: Goal input, plan, actions, observations, final result.
+Isolated Function: Pursues a task across multiple steps using tools or simulated tools.
+Design Levers: Autonomy level, plan visibility, approval gates, error handling, memory.
+Variants: [research-agent], [support-agent], [coding-agent], [ops-agent].
+Not This: [chatbot].
+
+Use when the system acts, not merely responds.
+
+⸻
+
+[copilot]
+
+Taxon: Intelligence → Assisted Work Companion
+Demo Signature: Workspace plus suggestions, inline actions, explain/edit/apply controls.
+Isolated Function: Helps a user perform work inside another artifact.
+Design Levers: Suggestion timing, intrusiveness, trust, undo, context awareness, command surface.
+Variants: [writing-copilot], [coding-copilot], [analytics-copilot], [design-copilot].
+Not This: [assistant] when detached from work.
+
+Use when AI assistance is embedded in a task surface.
+
+⸻
+
+[prompt-workbench]
+
+Taxon: Intelligence → Prompt Experimentation Environment
+Demo Signature: Prompt editor, variables, test cases, outputs, comparison/evaluation.
+Isolated Function: Lets users design and test prompts systematically.
+Design Levers: Versioning, variable injection, side-by-side outputs, scoring, templates.
+Variants: [llm-prompt-workbench], [system-prompt-workbench], [eval-prompt-workbench].
+Not This: [textarea].
+
+Use when prompt design is the artifact.
+
+⸻
+
+[evaluation-harness]
+
+Taxon: Intelligence → Output Testing System
+Demo Signature: Test cases, model/system outputs, metrics, pass/fail, comparison.
+Isolated Function: Evaluates behavior against expected outcomes or criteria.
+Design Levers: Test case design, scoring rubric, regressions, traces, thresholds.
+Variants: [llm-evaluation-harness], [classifier-evaluation-harness], [ux-evaluation-harness].
+Not This: [test-runner] when invisible.
+
+Use when quality measurement is visible and interactive.
+
+⸻
+
+[annotation-studio]
+
+Taxon: Intelligence → Human Labeling Workspace
+Demo Signature: Items to label, labeling controls, guidelines, progress, review.
+Isolated Function: Lets humans produce structured labels for data.
+Design Levers: Label schema, shortcuts, quality checks, disagreement handling, examples.
+Variants: [image-annotation-studio], [text-annotation-studio], [audio-annotation-studio].
+Not This: [form].
+
+Use when data labeling is the task.
+
+⸻
+
+[guardrail-console]
+
+Taxon: Intelligence → AI Behavior Control Surface
+Demo Signature: Policies/rules, test inputs, allowed/blocked outputs, violation logs.
+Isolated Function: Lets users define and test AI safety/behavior constraints.
+Design Levers: Policy language, test coverage, explanations, severity, override workflow.
+Variants: [content-guardrail-console], [policy-guardrail-console], [brand-guardrail-console].
+Not This: [settings-page].
+
+Use when AI boundaries are designed and verified.
+
+⸻
+
+Class VII: Control and Operations Tokens
+
+These tokens let users manage systems, entities, rules, access, or ongoing operations.
+
+⸻
+
+[admin-console]
+
+Taxon: Control Surface → System Management Hub
+Demo Signature: Users, settings, system status, logs, permissions, configuration panels.
+Isolated Function: Lets authorized users manage a system.
+Design Levers: Information architecture, safety, bulk actions, auditability, role-based views.
+Variants: [saas-admin-console], [school-admin-console], [tenant-admin-console].
+Not This: [settings-page].
+
+Use when management scope spans multiple system areas.
+
+⸻
+
+[settings-center]
+
+Taxon: Control Surface → Preference/Configuration Hub
+Demo Signature: Grouped settings, current state, explanations, save/reset behavior.
+Isolated Function: Lets users configure behavior or preferences.
+Design Levers: Grouping, defaults, risk warnings, dependency logic, search, reset.
+Variants: [account-settings-center], [workspace-settings-center], [privacy-settings-center].
+Not This: [toggle].
+
+Use when configuration has meaningful structure.
+
+⸻
+
+[permission-manager]
+
+Taxon: Control Surface → Access Governance Tool
+Demo Signature: Users/roles/resources, permission matrix, invite/edit/remove actions.
+Isolated Function: Controls who can access or modify what.
+Design Levers: Role model, inheritance, warnings, audit trail, bulk edits, least-privilege UX.
+Variants: [role-permission-manager], [team-access-manager], [sharing-permission-manager].
+Not This: [checkbox-list].
+
+Use when access control must be understandable.
+
+⸻
+
+[billing-center]
+
+Taxon: Control Surface → Financial Account Hub
+Demo Signature: Plan, invoices, payment method, usage, billing history, upgrade/cancel.
+Isolated Function: Lets users understand and manage billing.
+Design Levers: Transparency, invoice access, usage explanation, plan changes, cancellation UX.
+Variants: [saas-billing-center], [usage-billing-center], [team-billing-center].
+Not This: [payment-form].
+
+Use when financial account state is managed over time.
+
+⸻
+
+[subscription-manager]
+
+Taxon: Control Surface → Recurring Entitlement Manager
+Demo Signature: Current plan, renewal date, features, upgrade/downgrade/cancel controls.
+Isolated Function: Lets users manage a recurring product relationship.
+Design Levers: Retention, clarity, prorations, feature comparison, pause/cancel flow.
+Variants: [membership-manager], [plan-manager], [license-manager].
+Not This: [pricing-page].
+
+Use when ongoing entitlement is the central object.
+
+⸻
+
+[inventory-manager]
+
+Taxon: Control Surface → Stock/Asset Operations Tool
+Demo Signature: Items, quantities, status, locations, alerts, adjustments.
+Isolated Function: Lets users track and modify inventory state.
+Design Levers: Bulk editing, thresholds, location model, history, scanning/import.
+Variants: [warehouse-inventory-manager], [asset-inventory-manager], [retail-inventory-manager].
+Not This: [catalog].
+
+Use when items have operational quantities and state.
+
+⸻
+
+[crm-pipeline]
+
+Taxon: Control Surface → Relationship Progression System
+Demo Signature: Leads/deals, stages, owners, activity, forecast value, next actions.
+Isolated Function: Tracks entities moving through a sales/relationship process.
+Design Levers: Stage model, card density, activity logging, forecasting, automation.
+Variants: [sales-pipeline], [recruiting-pipeline], [partnership-pipeline].
+Not This: [kanban-board].
+
+Use when cards represent relationships with business outcomes.
+
+⸻
+
+[ticketing-system]
+
+Taxon: Control Surface → Request Resolution System
+Demo Signature: Ticket list, statuses, assignment, priority, thread/history, resolution action.
+Isolated Function: Manages incoming issues through resolution.
+Design Levers: Triage, SLA, assignment, priority, macros, escalation, collision handling.
+Variants: [support-ticketing-system], [it-ticketing-system], [bug-ticketing-system].
+Not This: [inbox].
+
+Use when messages become trackable work items.
+
+⸻
+
+[review-queue]
+
+Taxon: Control Surface → Human Decision Queue
+Demo Signature: Pending items, decision controls, context, priority, progress.
+Isolated Function: Lets users process items requiring approval/rejection/classification.
+Design Levers: Context density, shortcuts, batch decisions, confidence, escalation, audit trail.
+Variants: [content-review-queue], [application-review-queue], [fraud-review-queue].
+Not This: [list].
+
+Use when repeated human judgment is the core loop.
+
+⸻
+
+[moderation-console]
+
+Taxon: Control Surface → Policy Enforcement Workspace
+Demo Signature: Flagged content, policy context, user history, action controls, audit log.
+Isolated Function: Lets moderators enforce rules on content or users.
+Design Levers: Severity, evidence display, consistency, appeals, action safety, queue triage.
+Variants: [community-moderation-console], [trust-safety-console], [comment-moderation-console].
+Not This: [review-queue] when policy enforcement and sanctions dominate.
+
+Use when decisions alter user/content status.
+
+⸻
+
+[notification-center]
+
+Taxon: Control Surface → Event Attention Hub
+Demo Signature: Notifications grouped by type/time, read state, actions, preferences.
+Isolated Function: Collects and prioritizes system events requiring attention.
+Design Levers: Grouping, priority, read/unread state, actionability, noise reduction.
+Variants: [app-notification-center], [admin-notification-center], [security-notification-center].
+Not This: [toast].
+
+Use when notifications are a navigable workspace.
+
+⸻
+
+[rules-engine]
+
+Taxon: Control Surface → Conditional Logic Manager
+Demo Signature: Rules list, condition/action builder, priority/order, test results.
+Isolated Function: Lets users define if-this-then-that behavior.
+Design Levers: Rule syntax, ordering, conflicts, testing, simulation, versioning.
+Variants: [pricing-rules-engine], [routing-rules-engine], [eligibility-rules-engine].
+Not This: [if-statement].
+
+Use when users control operational logic.
+
+⸻
+
+[workflow-engine]
+
+Taxon: Control Surface → Process Execution System
+Demo Signature: Process definitions, running instances, statuses, assignments, history.
+Isolated Function: Executes and tracks structured workflows.
+Design Levers: State model, handoffs, exceptions, retries, visibility, auditability.
+Variants: [approval-workflow-engine], [case-workflow-engine], [fulfillment-workflow-engine].
+Not This: [workflow-builder].
+
+Use when the process runs and produces state.
+
+⸻
+
+[scheduler]
+
+Taxon: Control Surface → Time Allocation System
+Demo Signature: Calendar/timeline, resources, constraints, assignments, conflicts.
+Isolated Function: Allocates work, people, or resources over time.
+Design Levers: Conflict handling, availability, drag/drop, capacity, recurrence, optimization.
+Variants: [staff-scheduler], [job-scheduler], [content-scheduler], [appointment-scheduler].
+Not This: [calendar].
+
+Use when time assignment is the artifact.
+
+⸻
+
+[planner]
+
+Taxon: Control Surface → Goal-to-Sequence Organizer
+Demo Signature: Goal, tasks/milestones, dependencies, dates, progress.
+Isolated Function: Converts an objective into an organized plan.
+Design Levers: Dependency modeling, prioritization, effort estimates, sequencing, scenarios.
+Variants: [project-planner], [trip-planner], [meal-planner], [study-planner].
+Not This: [todo-list].
+
+Use when the plan’s structure matters.
+
+⸻
+
+[optimizer]
+
+Taxon: Control Surface → Constraint-Based Improvement System
+Demo Signature: Objective, constraints, candidate solutions, tradeoffs, chosen result.
+Isolated Function: Finds better arrangements under constraints.
+Design Levers: Objective function, constraints, tradeoff display, sensitivity, manual override.
+Variants: [route-optimizer], [budget-optimizer], [schedule-optimizer], [portfolio-optimizer].
+Not This: [calculator].
+
+Use when “best under constraints” is the function.
+
+⸻
+
+[simulator]
+
+Taxon: Control Surface → Scenario Execution Model
+Demo Signature: Initial conditions, adjustable parameters, run/reset, output state.
+Isolated Function: Shows what happens under modeled conditions.
+Design Levers: Parameter controls, realism, speed, uncertainty, visualization, scenario comparison.
+Variants: [business-simulator], [physics-simulator], [policy-simulator], [market-simulator].
+Not This: [animation].
+
+Use when behavior over time must be explored.
+
+⸻
+
+Class VIII: Collaboration and Communication Tokens
+
+These tokens organize human communication, shared work, or group state.
+
+⸻
+
+[chat-interface]
+
+Taxon: Collaboration → Conversational Exchange Surface
+Demo Signature: Message history, composer, participants/assistant, streaming or status.
+Isolated Function: Supports back-and-forth conversation.
+Design Levers: Threading, message states, citations, actions, memory, attachments, presence.
+Variants: [ai-chat-interface], [support-chat-interface], [team-chat-interface].
+Not This: [message-input].
+
+Use when conversation is the workspace.
+
+⸻
+
+[inbox]
+
+Taxon: Collaboration → Incoming Item Workspace
+Demo Signature: Item list, detail pane, read/unread state, actions, folders/filters.
+Isolated Function: Lets users process incoming communications or tasks.
+Design Levers: Triage, priority, threading, bulk actions, search, archive/delete flow.
+Variants: [email-inbox], [support-inbox], [lead-inbox], [notification-inbox].
+Not This: [list].
+
+Use when arrival, triage, and response define the work.
+
+⸻
+
+[kanban-board]
+
+Taxon: Collaboration → Stage-Based Work Board
+Demo Signature: Columns, cards, drag/drop, statuses, assignees, WIP.
+Isolated Function: Shows and modifies work moving through stages.
+Design Levers: Column model, card metadata, limits, drag behavior, filtering, swimlanes.
+Variants: [project-kanban-board], [editorial-kanban-board], [personal-kanban-board].
+Not This: [crm-pipeline] when business relationship semantics dominate.
+
+Use when work state is spatially organized by stage.
+
+⸻
+
+[task-manager]
+
+Taxon: Collaboration → Action Tracking System
+Demo Signature: Tasks, statuses, due dates, assignees, priority, completion.
+Isolated Function: Lets users define, track, and complete work items.
+Design Levers: Task hierarchy, recurrence, prioritization, reminders, dependencies.
+Variants: [personal-task-manager], [team-task-manager], [project-task-manager].
+Not This: [todo-list] if no meaningful structure exists.
+
+Use when task lifecycle is meaningful.
+
+⸻
+
+[knowledge-base]
+
+Taxon: Collaboration → Structured Knowledge Repository
+Demo Signature: Articles, categories, search, related content, feedback/helpfulness.
+Isolated Function: Stores and retrieves reusable explanations.
+Design Levers: IA, search, article templates, versioning, feedback, escalation paths.
+Variants: [support-knowledge-base], [internal-knowledge-base], [developer-knowledge-base].
+Not This: [article-list].
+
+Use when knowledge must be maintained and found.
+
+⸻
+
+[docs-portal]
+
+Taxon: Collaboration → Technical Knowledge Interface
+Demo Signature: Navigation, docs pages, search, examples, version/language controls.
+Isolated Function: Teaches users how to use a product/API/system.
+Design Levers: Navigation depth, examples, API reference, tutorials, versioning, copyable code.
+Variants: [api-docs-portal], [developer-docs-portal], [product-docs-portal].
+Not This: [knowledge-base] when instructional technical structure dominates.
+
+Use when documentation is itself the product surface.
+
+⸻
+
+[community-forum]
+
+Taxon: Collaboration → Public Discussion System
+Demo Signature: Topics, posts, replies, voting/reactions, tags, moderation states.
+Isolated Function: Lets users create and navigate shared discussions.
+Design Levers: Thread structure, reputation, moderation, discovery, sorting, participation cues.
+Variants: [support-forum], [developer-forum], [course-forum].
+Not This: [comment-section].
+
+Use when discussion has durable structure.
+
+⸻
+
+Cross-Family Special Tokens
+
+These cut across multiple classes and are especially powerful in coding prompts.
+
+⸻
+
+[workspace]
+
+Taxon: Composite Artifact → Persistent Work Environment
+Demo Signature: Sidebar/nav, primary work area, stateful objects, tools/actions.
+Isolated Function: Gives users a place to repeatedly perform a category of work.
+Design Levers: IA, object model, saved state, multitasking, navigation, density, command surface.
+Variants: [ai-workspace], [analytics-workspace], [creator-workspace], [admin-workspace].
+Not This: [page].
+
+Use when the user returns repeatedly to operate on evolving objects.
+
+⸻
+
+[console]
+
+Taxon: Composite Artifact → Technical Control Surface
+Demo Signature: Status, logs/config/actions, dense panels, operational controls.
+Isolated Function: Lets technical or administrative users inspect and control a system.
+Design Levers: Density, hierarchy, safety, auditability, command actions, error visibility.
+Variants: [developer-console], [security-console], [deployment-console], [moderation-console].
+Not This: [dashboard] when direct control dominates.
+
+Use when observation plus intervention matters.
+
+⸻
+
+[studio]
+
+Taxon: Composite Artifact → High-Control Creation Environment
+Demo Signature: Library/assets, editor/canvas, preview, variants, export/publish.
+Isolated Function: Lets users produce polished artifacts with reusable tools.
+Design Levers: Asset management, iteration, templates, preview fidelity, publishing.
+Variants: [content-studio], [design-studio], [prompt-studio], [video-studio].
+Not This: [editor].
+
+Use when creation includes a surrounding production system.
+
+⸻
+
+[explorer]
+
+Taxon: Composite Artifact → Navigable Investigation Surface
+Demo Signature: Entity list/map/tree, filters, detail panel, drilldown, path/context.
+Isolated Function: Lets users move through a complex domain space.
+Design Levers: Navigation model, context preservation, density, search, relationship display.
+Variants: [data-explorer], [map-explorer], [timeline-explorer], [file-explorer].
+Not This: [browser] when inspection and drilldown dominate.
+
+Use when traversal is the core behavior.
+
+⸻
+
+[workbench]
+
+Taxon: Composite Artifact → Technical/Analytical Workspace
+Demo Signature: Inputs, tools, outputs, saved experiments/views, logs/results.
+Isolated Function: Lets users iteratively perform serious work with feedback.
+Design Levers: Experiment history, comparison, configuration, repeatability, export, diagnostics.
+Variants: [analytics-workbench], [prompt-workbench], [data-workbench], [model-workbench].
+Not This: [dashboard].
+
+Use when the user manipulates variables and studies outputs.
+
+⸻
+
+Negative Index: Tokens That Usually Fail
+
+These are usually too atomic, hidden, incidental, or context-dependent to qualify.
+
+[button] — too atomic; generated competently as a side effect.
+[toggle] — boilerplate control.
+[dropdown] — boilerplate selector.
+[text-field] — not meaningful in isolation.
+[form] — usually too generic unless upgraded into [wizard], [intake-flow], [survey], [assessment], or [form-builder].
+[modal] — container pattern, not a complete function.
+[toast] — feedback primitive.
+[navbar] — navigation primitive.
+[sidebar] — layout/navigation primitive.
+[card] — presentation primitive.
+[table] — display primitive unless upgraded into [data-explorer] or [table-workbench].
+[chart] — display primitive unless upgraded into [dashboard], [report], [forecast-viewer], or [chart-builder].
+[endpoint] — invisible/incomplete in isolation.
+[webhook] — invisible/incomplete in isolation.
+[queue-worker] — invisible/incomplete in isolation.
+[auth-token] — not visually/functionally demoable.
+[database-schema] — not a user-facing functional artifact unless upgraded into [schema-builder].
+[middleware] — invisible orchestration.
+[api-client] — code-level utility, not a demoable artifact.
+
+⸻
+
+Upgrade Map
+
+Use this when a weak token is too small and needs a qualifying replacement.
+
+form → [wizard], [intake-flow], [assessment], [survey], [application-flow]
+search bar → [search-engine], [semantic-search], [resource-finder]
+table → [data-explorer], [table-workbench], [inventory-manager]
+chart → [dashboard], [report], [analytics-workbench], [forecast-viewer]
+settings page → [settings-center], [admin-console], [permission-manager]
+AI chat → [rag-chat], [agent], [copilot], [chat-interface]
+filters → [faceted-browser], [product-finder], [query-builder]
+workflow diagram → [workflow-builder], [workflow-engine], [diagram-editor]
+list of items → [catalog], [directory], [inbox], [review-queue], [kanban-board]
+calculator inputs → [calculator], [optimizer], [simulator]
+prompt box → [prompt-workbench], [generator], [evaluation-harness]
+
+⸻
+
+Prompt Grammar for Coding AI
+
+The useful pattern is:
+
+“Build a [token] for [domain] that [core behavior]. It should include [demo data], [main user actions], [state changes], [feedback/output], and [design constraints].”
+
+Examples:
+
+“Build a [wizard] for onboarding a new analytics customer. It should collect company type, connect a mock data source, recommend a dashboard template, validate each step, and end with a review screen.”
+
+“Build a [classifier] for support tickets. It should accept a ticket message, assign category and urgency, show confidence, explain the decision, and allow correction.”
+
+“Build an [analytics-workbench] for subscription churn. It should include mock cohorts, filters, charts, segment comparison, saved views, and an exportable insight summary.”
+
+“Build a [rules-engine] for routing inbound leads. It should let users create conditions, assign actions, reorder rules, test sample leads, and reveal conflicts.”
+
+“Build a [product-finder] for choosing home office chairs. It should ask about budget, body size, work style, and preferences, then recommend options with rationale and tradeoffs.”
+
+⸻
+
+Highest-Value Token Set
+
+For maximum semantic leverage with a coding AI, these are the densest tokens:
+
+[wizard]
+[dashboard]
+[search-engine]
+[semantic-search]
+[classifier]
+[extractor]
+[configurator]
+[calculator]
+[analytics-workbench]
+[data-explorer]
+[workflow-builder]
+[rules-engine]
+[admin-console]
+[review-queue]
+[agent]
+[copilot]
+[rag-chat]
+[evaluation-harness]
+[simulator]
+[optimizer]
+[planner]
+[marketplace]
+[product-finder]
+[docs-portal]
+[workspace]
+
+###
+
+Yes. This is the supplemental bestiary: not the normal “build me a dashboard” vocabulary, but the strange, high-specificity tokens that make coding AIs generate systems with unusually precise mechanics. 🧪
+
+These are especially useful when the desired artifact has hidden logic, auditability, review loops, uncertainty, compliance, traces, simulations, or operational state.
+
+Esoteric Token Supplement
+
+Scope Rule
+
+These tokens qualify when they still produce an isolated, demonstrable artifact, but their semantic force is more specialized than the core manual.
+
+They are not primitives.
+They are not merely backend nouns.
+They are not generic app screens.
+They imply a system shape.
+
+A good esoteric token tells the AI not just “what to show,” but “what kind of logic must exist.”
+
+⸻
+
+Class I: Decision Logic Systems
+
+These tokens create systems that evaluate conditions, apply rules, or produce structured judgments.
+
+⸻
+
+[decision-table]
+
+Taxon: Decision Logic → Tabular Rule System
+Demo Signature: Conditions as columns, outcomes as rows, matching result preview.
+Isolated Function: Converts condition combinations into deterministic outcomes.
+Design Levers: Rule priority, conflict detection, wildcard handling, test cases, explanation.
+Boundary: Not [table]; the table executes logic.
+
+Use when business rules need to be visible, editable, and testable.
+
+⸻
+
+[decision-tree-builder]
+
+Taxon: Decision Logic → Branching Judgment Designer
+Demo Signature: Nodes, branches, conditions, terminal outcomes, test traversal.
+Isolated Function: Lets users create branching logic that leads to conclusions.
+Design Levers: Node types, branch labels, validation, preview path, pruning, confidence.
+Boundary: Not [flowchart-editor]; the tree decides.
+
+Use when the user needs visible branching reasoning.
+
+⸻
+
+[eligibility-checker]
+
+Taxon: Decision Logic → Qualification System
+Demo Signature: Input criteria, eligibility result, failed requirements, next steps.
+Isolated Function: Determines whether a person/entity qualifies for something.
+Design Levers: Rule transparency, partial eligibility, appeals, missing info handling.
+Boundary: Not [form]; the result is qualification.
+
+Use for benefits, grants, loans, programs, access, plans, and enrollment.
+
+⸻
+
+[policy-engine]
+
+Taxon: Decision Logic → Rule Enforcement System
+Demo Signature: Policies, conditions, decisions, allowed/denied result, rationale.
+Isolated Function: Applies policy rules to cases or actions.
+Design Levers: Policy hierarchy, exceptions, severity, overrides, audit trail.
+Boundary: Not [rules-engine] when governance and enforcement dominate.
+
+Use when rules represent institutional authority.
+
+⸻
+
+[policy-simulator]
+
+Taxon: Decision Logic → Rule Consequence Model
+Demo Signature: Policy settings, population/case samples, projected outcomes.
+Isolated Function: Shows what a policy would do before it is adopted.
+Design Levers: Assumptions, scenarios, sensitivity, equity/impact breakdowns.
+Boundary: Not [simulator] unless the modeled object is policy.
+
+Use when decisions need consequence previews.
+
+⸻
+
+[constraint-solver]
+
+Taxon: Decision Logic → Valid Arrangement Finder
+Demo Signature: Constraints, variables, candidate solutions, infeasible explanations.
+Isolated Function: Finds valid configurations under restrictions.
+Design Levers: Constraint priority, hard vs soft rules, tradeoffs, override handling.
+Boundary: Not [optimizer]; validity comes before bestness.
+
+Use when “what arrangements are even possible?” is the question.
+
+⸻
+
+[exception-manager]
+
+Taxon: Decision Logic → Rule Deviation Workflow
+Demo Signature: Exception request, reason, affected rule, approver, decision history.
+Isolated Function: Handles cases that do not fit normal rules.
+Design Levers: Justification, escalation, temporary vs permanent exceptions, auditability.
+Boundary: Not [approval-flow]; the core object is deviation.
+
+Use when systems need controlled escape hatches.
+
+⸻
+
+[approval-matrix]
+
+Taxon: Decision Logic → Authority Routing System
+Demo Signature: Request attributes, required approvers, thresholds, status.
+Isolated Function: Determines who must approve what.
+Design Levers: Thresholds, roles, delegation, escalation, conflicts, parallel approvals.
+Boundary: Not [permission-manager]; this governs decisions, not access.
+
+Use for procurement, finance, HR, publishing, legal, and release approvals.
+
+⸻
+
+[risk-scoring-engine]
+
+Taxon: Decision Logic → Weighted Risk Judgment System
+Demo Signature: Inputs, weighted factors, score, tier, explanation.
+Isolated Function: Converts evidence into a risk classification.
+Design Levers: Factor weights, thresholds, calibration, confidence, factor contribution.
+Boundary: Not [scorecard]; the score changes downstream behavior.
+
+Use when the output controls review, routing, approval, or denial.
+
+⸻
+
+Class II: Evidence, Audit, and Governance Systems
+
+These tokens produce systems where traceability matters as much as the current state.
+
+⸻
+
+[audit-trail]
+
+Taxon: Governance → Historical Action Ledger
+Demo Signature: Event timeline, actor, action, timestamp, before/after state.
+Isolated Function: Shows who changed what, when, and why.
+Design Levers: Diff display, filtering, retention, export, tamper evidence.
+Boundary: Not [activity-feed]; auditability is the function.
+
+Use when history must survive dispute.
+
+⸻
+
+[evidence-locker]
+
+Taxon: Governance → Evidence Collection Repository
+Demo Signature: Evidence items, source, status, chain notes, review actions.
+Isolated Function: Stores and organizes supporting materials for a case or decision.
+Design Levers: Provenance, admissibility, tagging, redaction, access controls.
+Boundary: Not [file-manager]; evidentiary meaning is central.
+
+Use when files are proof, not attachments.
+
+⸻
+
+[case-dossier]
+
+Taxon: Governance → Consolidated Case Record
+Demo Signature: Subject, timeline, evidence, notes, decisions, status.
+Isolated Function: Gives a complete operational view of a case.
+Design Levers: Section hierarchy, chronology, evidence linking, decision log, confidentiality.
+Boundary: Not [profile-page]; the dossier exists for investigation or adjudication.
+
+Use for legal, compliance, fraud, support escalation, HR, and risk review.
+
+⸻
+
+[chain-of-custody-log]
+
+Taxon: Governance → Custody Transfer Ledger
+Demo Signature: Item, current holder, transfer history, timestamps, signatures.
+Isolated Function: Proves continuity of possession/control.
+Design Levers: Transfer validation, signatures, gaps, sealed states, export.
+Boundary: Not [audit-trail]; custody is the tracked property.
+
+Use when possession itself is evidence.
+
+⸻
+
+[compliance-matrix]
+
+Taxon: Governance → Requirement Coverage Grid
+Demo Signature: Requirements, controls, evidence, owners, status, gaps.
+Isolated Function: Maps obligations to proof of compliance.
+Design Levers: Framework mapping, gap severity, evidence freshness, owner accountability.
+Boundary: Not [checklist]; coverage logic matters.
+
+Use when requirements must be traceably satisfied.
+
+⸻
+
+[control-mapper]
+
+Taxon: Governance → Control-to-Requirement Alignment System
+Demo Signature: Controls, frameworks, overlapping requirements, coverage status.
+Isolated Function: Shows how one control satisfies multiple obligations.
+Design Levers: Many-to-many mappings, inheritance, evidence reuse, confidence.
+Boundary: Not [compliance-matrix]; mapping is the work.
+
+Use for SOC 2, ISO, HIPAA, PCI, internal policy, and security governance systems.
+
+⸻
+
+[attestation-portal]
+
+Taxon: Governance → Statement Collection System
+Demo Signature: Attestation request, signer, statement, evidence, status.
+Isolated Function: Collects formal confirmations from responsible parties.
+Design Levers: Wording, reminders, signer identity, due dates, legal framing.
+Boundary: Not [survey]; responses carry accountability.
+
+Use when people must certify that something is true.
+
+⸻
+
+[redaction-studio]
+
+Taxon: Governance → Sensitive Information Removal Workspace
+Demo Signature: Document preview, detected sensitive spans, redaction tools, export.
+Isolated Function: Lets users remove protected information safely.
+Design Levers: Detection confidence, review queue, irreversible export, categories.
+Boundary: Not [document-editor]; removal safety dominates.
+
+Use for legal docs, FOIA, healthcare, finance, HR, and investigations.
+
+⸻
+
+[records-retention-console]
+
+Taxon: Governance → Lifecycle Policy Manager
+Demo Signature: Record types, retention rules, expiration dates, hold states.
+Isolated Function: Controls how long records are kept or destroyed.
+Design Levers: Legal holds, policy hierarchy, deletion review, exceptions, audit export.
+Boundary: Not [file-manager].
+
+Use when time-based governance matters.
+
+⸻
+
+[change-log-explorer]
+
+Taxon: Governance → Version/Change Investigation Tool
+Demo Signature: Versions, diffs, authors, timestamps, filters, rollback/compare.
+Isolated Function: Lets users inspect how an artifact changed over time.
+Design Levers: Diff clarity, version grouping, semantic changes, blame view.
+Boundary: Not [audit-trail] when artifact evolution is the focus.
+
+Use for documents, configs, policies, models, schemas, and content.
+
+⸻
+
+Class III: Graph, Knowledge, and Semantic Systems
+
+These tokens create systems based on entities, relationships, meaning, and structure.
+
+⸻
+
+[knowledge-graph-explorer]
+
+Taxon: Semantic System → Entity Relationship Explorer
+Demo Signature: Nodes, edges, entity detail panel, filters, path traversal.
+Isolated Function: Lets users explore connected knowledge.
+Design Levers: Relationship types, graph layout, path finding, entity cards, clustering.
+Boundary: Not [diagram]; graph data is queryable.
+
+Use when relationships are first-class data.
+
+⸻
+
+[ontology-editor]
+
+Taxon: Semantic System → Concept Model Designer
+Demo Signature: Classes, properties, relationships, constraints, examples.
+Isolated Function: Lets users define a formal conceptual model.
+Design Levers: Hierarchy, inheritance, validation, examples, namespace handling.
+Boundary: Not [taxonomy-manager]; relationships exceed parent-child categories.
+
+Use when the system needs semantic structure, not just labels.
+
+⸻
+
+[taxonomy-manager]
+
+Taxon: Semantic System → Category Hierarchy Manager
+Demo Signature: Tree of categories, synonyms, descriptions, assigned items.
+Isolated Function: Lets users create and maintain category systems.
+Design Levers: Nesting, aliases, merge/split, item counts, governance.
+Boundary: Not [tag-manager]; hierarchy and meaning matter.
+
+Use when classification structure itself needs design.
+
+⸻
+
+[entity-resolution-workbench]
+
+Taxon: Semantic System → Duplicate Identity Resolver
+Demo Signature: Candidate records, similarity signals, merge/split decisions.
+Isolated Function: Determines whether multiple records refer to the same entity.
+Design Levers: Match confidence, field comparison, survivorship rules, undo.
+Boundary: Not [deduplication-console] when identity semantics matter.
+
+Use for people, companies, addresses, products, accounts, and records.
+
+⸻
+
+[relationship-mapper]
+
+Taxon: Semantic System → Connection Mapping Surface
+Demo Signature: Entities, relationship lines, labels, strength/type, filters.
+Isolated Function: Maps how entities relate.
+Design Levers: Directionality, weighting, temporal validity, relationship evidence.
+Boundary: Not [knowledge-graph-explorer]; construction/curation dominates.
+
+Use when users create or verify connections.
+
+⸻
+
+[lineage-explorer]
+
+Taxon: Semantic System → Origin and Transformation Tracer
+Demo Signature: Source, transformations, downstream outputs, impact paths.
+Isolated Function: Shows where data/artifacts came from and where they go.
+Design Levers: Granularity, transformation details, freshness, ownership, broken links.
+Boundary: Not [timeline-explorer]; origin flow matters.
+
+Use when provenance and downstream dependency matter.
+
+⸻
+
+[impact-analysis-map]
+
+Taxon: Semantic System → Change Consequence Explorer
+Demo Signature: Proposed change, affected objects, severity, dependency paths.
+Isolated Function: Shows what will be affected by a change.
+Design Levers: Impact radius, confidence, grouping, mitigation steps, ownership.
+Boundary: Not [dependency-graph]; consequence analysis is the function.
+
+Use before migrations, releases, policy changes, schema changes, and org changes.
+
+⸻
+
+[dependency-graph]
+
+Taxon: Semantic System → Dependency Visibility Surface
+Demo Signature: Components, links, direction, health/status, cycle warnings.
+Isolated Function: Shows what depends on what.
+Design Levers: Direction clarity, grouping, cycle detection, critical path, filtering.
+Boundary: Not [diagram]; dependency semantics drive the interface.
+
+Use when hidden coupling must become visible.
+
+⸻
+
+[semantic-layer-builder]
+
+Taxon: Semantic System → Business Metric Definition Tool
+Demo Signature: Metrics, dimensions, data sources, definitions, preview queries.
+Isolated Function: Lets users define reusable business meaning over raw data.
+Design Levers: Metric formulas, governance, lineage, tests, naming, ownership.
+Boundary: Not [schema-builder]; meaning sits above storage.
+
+Use when “revenue,” “active user,” or “conversion” must be consistently defined.
+
+⸻
+
+[mapping-workbench]
+
+Taxon: Semantic System → Source-to-Target Alignment Tool
+Demo Signature: Source fields, target fields, transformation rules, validation preview.
+Isolated Function: Maps one structure into another.
+Design Levers: Auto-matching, transformation functions, validation, unmapped fields.
+Boundary: Not [importer]; mapping is the core work.
+
+Use for migrations, integrations, ETL, schemas, taxonomies, and normalized records.
+
+⸻
+
+Class IV: Data Quality and Transformation Systems
+
+These tokens produce systems that inspect, repair, standardize, or generate data.
+
+⸻
+
+[reconciliation-workbench]
+
+Taxon: Data Quality → Cross-Source Consistency Resolver
+Demo Signature: Two or more sources, mismatches, suggested resolutions, audit result.
+Isolated Function: Resolves differences between records that should agree.
+Design Levers: Matching rules, tolerance, evidence, bulk approval, exception handling.
+Boundary: Not [comparison-table]; reconciliation changes trusted state.
+
+Use when two systems disagree and someone must settle the record.
+
+⸻
+
+[normalization-workbench]
+
+Taxon: Data Quality → Standardization Workspace
+Demo Signature: Raw values, normalized output, rules, exceptions, preview.
+Isolated Function: Converts inconsistent data into standard forms.
+Design Levers: Rule authoring, examples, confidence, locale/domain conventions.
+Boundary: Not [formatter]; systematic cleanup is the artifact.
+
+Use for names, addresses, product attributes, categories, units, and codes.
+
+⸻
+
+[deduplication-console]
+
+Taxon: Data Quality → Duplicate Review System
+Demo Signature: Duplicate candidates, similarity scores, merge/ignore actions.
+Isolated Function: Finds and resolves duplicate records.
+Design Levers: Match thresholds, field comparison, merge preview, undo, bulk mode.
+Boundary: Not [entity-resolution-workbench] when identity modeling is deeper.
+
+Use when data cleanliness is operational.
+
+⸻
+
+[data-profiler]
+
+Taxon: Data Quality → Dataset Health Inspector
+Demo Signature: Column summaries, distributions, nulls, outliers, examples.
+Isolated Function: Reveals the shape and quality of a dataset.
+Design Levers: Profiling depth, anomaly flags, sampling, inferred types, warnings.
+Boundary: Not [data-explorer]; quality inspection dominates.
+
+Use before import, modeling, analytics, or migration.
+
+⸻
+
+[data-quality-monitor]
+
+Taxon: Data Quality → Ongoing Quality Sentinel
+Demo Signature: Quality rules, failing records, trend charts, alerts, owners.
+Isolated Function: Continuously detects data quality problems.
+Design Levers: Rule thresholds, severity, ownership, freshness, incident creation.
+Boundary: Not [monitoring-console]; data correctness is the monitored object.
+
+Use when bad data causes downstream damage.
+
+⸻
+
+[schema-drift-monitor]
+
+Taxon: Data Quality → Structure Change Detector
+Demo Signature: Expected schema, observed schema, changes, severity, affected consumers.
+Isolated Function: Detects unexpected changes in data shape.
+Design Levers: Allowed changes, breaking-change detection, notifications, lineage.
+Boundary: Not [schema-builder]; drift detection is the point.
+
+Use when upstream changes break downstream systems.
+
+⸻
+
+[transformation-pipeline-builder]
+
+Taxon: Data Quality → Data Processing Designer
+Demo Signature: Source, transformation steps, preview output, validation, run history.
+Isolated Function: Lets users build visible data transformation flows.
+Design Levers: Step types, previews, error handling, reusable transforms, scheduling.
+Boundary: Not [workflow-builder]; data transformation dominates.
+
+Use when data must move through staged processing.
+
+⸻
+
+[import-mapper]
+
+Taxon: Data Quality → External Data Intake Mapper
+Demo Signature: Uploaded sample, column mapping, validation errors, import preview.
+Isolated Function: Converts external data into internal structure.
+Design Levers: Auto-detect, required fields, error messaging, sample validation.
+Boundary: Not [file-upload].
+
+Use when import quality matters more than upload.
+
+⸻
+
+[validation-workbench]
+
+Taxon: Data Quality → Rule Testing Workspace
+Demo Signature: Validation rules, sample records, pass/fail results, error explanations.
+Isolated Function: Lets users define and test correctness rules.
+Design Levers: Rule language, examples, severity, bulk validation, exports.
+Boundary: Not [form-validation]; validation is the artifact.
+
+Use when correctness criteria need to be designed.
+
+⸻
+
+[synthetic-data-generator]
+
+Taxon: Data Quality → Artificial Dataset Factory
+Demo Signature: Schema/constraints, generation settings, preview records, export.
+Isolated Function: Produces realistic mock data under constraints.
+Design Levers: Distributions, relationships, privacy, edge cases, realism.
+Boundary: Not [faker-script]; user control and preview qualify it.
+
+Use for demos, testing, ML, privacy-preserving workflows, and prototyping.
+
+⸻
+
+Class V: AI Evaluation and LLM Operations Systems
+
+These tokens create unusually precise AI tooling.
+
+⸻
+
+[model-arena]
+
+Taxon: AI Ops → Side-by-Side Model Comparison
+Demo Signature: Same input, multiple model outputs, ratings, winner, notes.
+Isolated Function: Compares model behavior under identical conditions.
+Design Levers: Blind mode, scoring rubric, pairwise ranking, latency/cost display.
+Boundary: Not [playground]; comparison is the point.
+
+Use when choosing or tuning models.
+
+⸻
+
+[prompt-regression-suite]
+
+Taxon: AI Ops → Prompt Stability Tester
+Demo Signature: Prompt versions, test cases, outputs, pass/fail, diff.
+Isolated Function: Detects whether prompt changes break expected behavior.
+Design Levers: Golden outputs, tolerance, rubric scoring, version history.
+Boundary: Not [prompt-workbench]; regression detection dominates.
+
+Use when prompts are production assets.
+
+⸻
+
+[eval-arena]
+
+Taxon: AI Ops → Human/Automated Evaluation Surface
+Demo Signature: Outputs, rubrics, scores, reviewers, aggregate metrics.
+Isolated Function: Evaluates generated outputs against criteria.
+Design Levers: Rubric design, reviewer agreement, sampling, bias control, score weighting.
+Boundary: Not [evaluation-harness] when comparative judging dominates.
+
+Use when quality needs systematic review.
+
+⸻
+
+[golden-dataset-manager]
+
+Taxon: AI Ops → Reference Test Set Manager
+Demo Signature: Test examples, expected outputs, labels, coverage, versioning.
+Isolated Function: Maintains trusted examples for evaluation.
+Design Levers: Coverage gaps, versioning, metadata, edge cases, ownership.
+Boundary: Not [dataset-browser]; canonical evaluation status matters.
+
+Use when examples become the source of truth.
+
+⸻
+
+[annotation-review-console]
+
+Taxon: AI Ops → Label Quality Review System
+Demo Signature: Labeled items, reviewer decisions, disagreements, quality metrics.
+Isolated Function: Reviews and improves human-generated labels.
+Design Levers: Inter-annotator agreement, adjudication, guidelines, sampling.
+Boundary: Not [annotation-studio]; review, not first-pass labeling.
+
+Use when labeled data needs quality control.
+
+⸻
+
+[rag-inspector]
+
+Taxon: AI Ops → Retrieval-Augmented Answer Debugger
+Demo Signature: Query, retrieved chunks, rankings, final answer, citations.
+Isolated Function: Shows why a RAG answer happened.
+Design Levers: Chunk visibility, retrieval scores, source relevance, prompt trace.
+Boundary: Not [rag-chat]; inspection dominates conversation.
+
+Use when grounded AI answers need debugging.
+
+⸻
+
+[citation-auditor]
+
+Taxon: AI Ops → Source Support Verifier
+Demo Signature: Answer claims, cited sources, support status, unsupported spans.
+Isolated Function: Checks whether cited material supports generated statements.
+Design Levers: Claim extraction, source highlighting, confidence, correction workflow.
+Boundary: Not [citation-list].
+
+Use when source-grounded accuracy matters.
+
+⸻
+
+[hallucination-lab]
+
+Taxon: AI Ops → Failure Discovery Environment
+Demo Signature: Test prompts, model outputs, unsupported content flags, failure types.
+Isolated Function: Finds and categorizes unsupported AI behavior.
+Design Levers: Adversarial tests, domain sets, severity, reproducibility.
+Boundary: Not [guardrail-console]; discovery dominates enforcement.
+
+Use when you need to expose model failure modes.
+
+⸻
+
+[red-team-lab]
+
+Taxon: AI Ops → Adversarial Testing Workspace
+Demo Signature: Attack prompts, target policies, model responses, violation outcomes.
+Isolated Function: Tests systems against hostile or edge-case inputs.
+Design Levers: Attack taxonomy, severity, reproducibility, mitigation notes.
+Boundary: Not [hallucination-lab]; adversarial intent dominates.
+
+Use when robustness under abuse matters.
+
+⸻
+
+[agent-trace-viewer]
+
+Taxon: AI Ops → Agent Execution Inspector
+Demo Signature: Goal, plan, tool calls, observations, intermediate reasoning summary, result.
+Isolated Function: Makes multi-step agent behavior inspectable.
+Design Levers: Step grouping, tool payload display, error states, replay, cost/time.
+Boundary: Not [log-explorer]; agent cognition/action sequence is the object.
+
+Use when agents act across steps and tools.
+
+⸻
+
+[tool-use-simulator]
+
+Taxon: AI Ops → Mock Tool Interaction Tester
+Demo Signature: Agent prompt, available tools, simulated tool responses, final behavior.
+Isolated Function: Tests how an agent chooses and uses tools.
+Design Levers: Tool schemas, fake responses, failure cases, approval gates.
+Boundary: Not [sandbox]; tool selection behavior is the test.
+
+Use before connecting real APIs.
+
+⸻
+
+[guardrail-testbench]
+
+Taxon: AI Ops → Policy Boundary Tester
+Demo Signature: Guardrail rules, test inputs, expected allow/block, results.
+Isolated Function: Tests whether AI behavior constraints work.
+Design Levers: Test coverage, severity, explanations, regression tests.
+Boundary: Not [guardrail-console]; test execution dominates.
+
+Use when safety rules need verification.
+
+⸻
+
+Class VI: Operations, Reliability, and Release Systems
+
+These tokens create operationally serious systems.
+
+⸻
+
+[observability-console]
+
+Taxon: Reliability → System Behavior Visibility Hub
+Demo Signature: Metrics, logs, traces, alerts, service health.
+Isolated Function: Shows how a system behaves in production.
+Design Levers: Signal correlation, severity, drilldown, time windows, ownership.
+Boundary: Not [dashboard]; production behavior visibility dominates.
+
+Use when operations need cross-signal awareness.
+
+⸻
+
+[log-explorer]
+
+Taxon: Reliability → Event Record Search Surface
+Demo Signature: Search query, log stream, filters, structured fields, time range.
+Isolated Function: Lets users investigate raw event records.
+Design Levers: Query language, highlighting, field extraction, saved searches.
+Boundary: Not [table]; temporal event investigation matters.
+
+Use when logs are the evidence source.
+
+⸻
+
+[trace-viewer]
+
+Taxon: Reliability → Request Path Inspector
+Demo Signature: Spans, durations, services, errors, waterfall view.
+Isolated Function: Shows how one request moved through a system.
+Design Levers: Span hierarchy, timing, errors, service boundaries, payload snippets.
+Boundary: Not [timeline]; distributed execution is the object.
+
+Use when latency or failure requires path-level analysis.
+
+⸻
+
+[incident-war-room]
+
+Taxon: Reliability → Active Incident Coordination Space
+Demo Signature: Incident status, timeline, roles, updates, action items, affected systems.
+Isolated Function: Coordinates live response to a production problem.
+Design Levers: Role clarity, severity, comms, action ownership, postmortem capture.
+Boundary: Not [incident-console] if collaboration dominates.
+
+Use when humans must coordinate under pressure.
+
+⸻
+
+[runbook-executor]
+
+Taxon: Reliability → Guided Operations Procedure
+Demo Signature: Procedure steps, checks, command outputs, confirmations, rollback path.
+Isolated Function: Guides users through operational remediation.
+Design Levers: Safety gates, prechecks, branching, evidence capture, automation hooks.
+Boundary: Not [checklist]; steps interact with system state.
+
+Use when operations require repeatable procedures.
+
+⸻
+
+[feature-flag-console]
+
+Taxon: Reliability → Runtime Feature Control Surface
+Demo Signature: Flags, environments, targeting rules, rollout percentage, kill switch.
+Isolated Function: Controls feature exposure without redeploying.
+Design Levers: Targeting, rollout safety, audit, environment separation, dependencies.
+Boundary: Not [settings-center]; release behavior is controlled.
+
+Use for staged rollouts, experiments, and emergency shutoff.
+
+⸻
+
+[deployment-pipeline]
+
+Taxon: Reliability → Release Execution Flow
+Demo Signature: Build/test/deploy stages, statuses, artifacts, approvals, logs.
+Isolated Function: Shows and controls how software moves to production.
+Design Levers: Stage gates, rollback, environment promotion, failure visibility.
+Boundary: Not [workflow]; software release semantics dominate.
+
+Use when the system is about shipping code.
+
+⸻
+
+[release-dashboard]
+
+Taxon: Reliability → Release Readiness Overview
+Demo Signature: Version, blockers, tests, approvals, rollout status, risk.
+Isolated Function: Shows whether a release is ready or safe.
+Design Levers: Risk signals, ownership, environment status, test confidence.
+Boundary: Not [dashboard]; release decision dominates.
+
+Use before launch, deploy, migration, or feature rollout.
+
+⸻
+
+[rollback-console]
+
+Taxon: Reliability → Recovery Control Surface
+Demo Signature: Current version, previous versions, impact, rollback action, checks.
+Isolated Function: Lets users safely revert a change.
+Design Levers: Confirmation, blast radius, dependency checks, audit, recovery status.
+Boundary: Not [button]; rollback requires situational context.
+
+Use when reversal is dangerous enough to design explicitly.
+
+⸻
+
+[capacity-planner]
+
+Taxon: Reliability → Load and Resource Projection Tool
+Demo Signature: Demand assumptions, resource limits, forecast, bottlenecks.
+Isolated Function: Estimates whether resources meet future demand.
+Design Levers: Growth assumptions, headroom, scenarios, cost, thresholds.
+Boundary: Not [forecast-viewer]; capacity constraints dominate.
+
+Use for infrastructure, staffing, inventory, seats, compute, and fulfillment.
+
+⸻
+
+[service-map]
+
+Taxon: Reliability → System Dependency Visibility Surface
+Demo Signature: Services, dependencies, health, traffic, ownership.
+Isolated Function: Shows how services connect and affect each other.
+Design Levers: Health overlay, traffic thickness, ownership, critical path, alerts.
+Boundary: Not [dependency-graph] when live service state matters.
+
+Use when architecture and operations meet.
+
+⸻
+
+[slo-dashboard]
+
+Taxon: Reliability → Reliability Target Monitor
+Demo Signature: SLOs, error budget, burn rate, alerts, affected services.
+Isolated Function: Shows whether reliability commitments are being met.
+Design Levers: Windows, burn-rate visuals, service grouping, alert thresholds.
+Boundary: Not [monitoring-console]; contractual reliability targets dominate.
+
+Use when reliability has quantified promises.
+
+⸻
+
+Class VII: Security, Fraud, and Risk Systems
+
+These tokens create systems for threat, anomaly, and abuse reasoning.
+
+⸻
+
+[threat-modeling-workbench]
+
+Taxon: Security → Threat Scenario Designer
+Demo Signature: Assets, actors, attack paths, mitigations, residual risk.
+Isolated Function: Helps users identify and reason about threats.
+Design Levers: Threat taxonomy, asset criticality, mitigation status, diagrams.
+Boundary: Not [risk-register]; attack modeling dominates.
+
+Use before building or changing sensitive systems.
+
+⸻
+
+[attack-surface-map]
+
+Taxon: Security → Exposure Visibility Surface
+Demo Signature: Assets, endpoints, entry points, vulnerabilities, exposure score.
+Isolated Function: Shows where a system can be attacked.
+Design Levers: Asset grouping, severity, ownership, internet exposure, remediation.
+Boundary: Not [service-map]; adversarial exposure dominates.
+
+Use when visibility into exposed surfaces matters.
+
+⸻
+
+[fraud-review-console]
+
+Taxon: Security → Suspicious Case Review Workspace
+Demo Signature: Case, signals, transaction/user history, risk score, decision actions.
+Isolated Function: Lets analysts decide whether activity is fraudulent.
+Design Levers: Evidence density, timelines, confidence, false-positive handling, audit.
+Boundary: Not [review-queue]; fraud semantics dominate.
+
+Use for payments, accounts, claims, marketplaces, and abuse.
+
+⸻
+
+[anomaly-detection-workbench]
+
+Taxon: Security/Data → Outlier Investigation Tool
+Demo Signature: Metrics/events, anomaly flags, baselines, explanation, investigation path.
+Isolated Function: Detects and explains unusual behavior.
+Design Levers: Baseline model, seasonality, sensitivity, false positives, drilldowns.
+Boundary: Not [alert-list].
+
+Use when “unusual compared to normal” is the core signal.
+
+⸻
+
+[risk-register]
+
+Taxon: Risk → Risk Inventory and Tracking System
+Demo Signature: Risks, likelihood, impact, owner, mitigation, status.
+Isolated Function: Tracks known risks and mitigation progress.
+Design Levers: Scoring model, heatmap, ownership, review cadence, residual risk.
+Boundary: Not [task-list].
+
+Use when risks themselves are managed objects.
+
+⸻
+
+[access-review-console]
+
+Taxon: Security → Periodic Access Certification Surface
+Demo Signature: Users, roles, resources, reviewer decisions, justification.
+Isolated Function: Lets reviewers confirm or revoke access.
+Design Levers: Risk flags, stale access, bulk decisions, evidence, attestation.
+Boundary: Not [permission-manager]; review/certification dominates.
+
+Use for compliance-heavy access governance.
+
+⸻
+
+[permission-audit]
+
+Taxon: Security → Access Investigation Artifact
+Demo Signature: Subject/resource, permissions, source of access, history, anomalies.
+Isolated Function: Explains why access exists.
+Design Levers: Inheritance paths, role sources, risky grants, timeline.
+Boundary: Not [access-review-console]; investigation dominates.
+
+Use when “why does this user have access?” must be answered.
+
+⸻
+
+[secrets-inventory]
+
+Taxon: Security → Sensitive Credential Registry
+Demo Signature: Secrets, owners, rotation status, age, exposure risk.
+Isolated Function: Tracks sensitive credentials and their lifecycle.
+Design Levers: Rotation alerts, scope, ownership, leak status, environment grouping.
+Boundary: Not [password-manager]; operational governance dominates.
+
+Use when credentials need inventory and accountability.
+
+⸻
+
+[vulnerability-triage]
+
+Taxon: Security → Remediation Prioritization Workspace
+Demo Signature: Vulnerabilities, affected assets, severity, exploitability, owner, status.
+Isolated Function: Helps prioritize and track remediation.
+Design Levers: Risk scoring, asset criticality, exploit evidence, SLA, grouping.
+Boundary: Not [bug-tracker]; security risk dominates.
+
+Use when many vulnerabilities compete for attention.
+
+⸻
+
+[abuse-detection-console]
+
+Taxon: Security → Platform Abuse Investigation Surface
+Demo Signature: Accounts/content/events, abuse signals, linked entities, action controls.
+Isolated Function: Detects and responds to misuse of a platform.
+Design Levers: Pattern visibility, entity linking, enforcement actions, appeals, evidence.
+Boundary: Not [moderation-console]; behavior patterns dominate content judgment.
+
+Use for spam, bots, scraping, harassment rings, ban evasion, and platform manipulation.
+
+⸻
+
+Class VIII: Planning, Allocation, and Scenario Systems
+
+These tokens create systems for future-state reasoning.
+
+⸻
+
+[scenario-planner]
+
+Taxon: Planning → Alternative Future Builder
+Demo Signature: Assumptions, scenarios, projected outcomes, comparison.
+Isolated Function: Lets users compare possible futures.
+Design Levers: Assumptions, sensitivity, naming, side-by-side comparison, uncertainty.
+Boundary: Not [planner]; multiple futures dominate.
+
+Use when choosing requires considering alternate conditions.
+
+⸻
+
+[resource-allocation-board]
+
+Taxon: Planning → Resource Assignment Surface
+Demo Signature: Resources, demands, constraints, assignments, conflicts.
+Isolated Function: Allocates limited resources across competing needs.
+Design Levers: Capacity, priority, drag/drop, fairness, utilization, conflicts.
+Boundary: Not [scheduler] unless time is secondary.
+
+Use when scarcity must be visibly managed.
+
+⸻
+
+[route-planner]
+
+Taxon: Planning → Ordered Movement System
+Demo Signature: Stops, map, constraints, sequence, travel estimates.
+Isolated Function: Plans an efficient or valid route.
+Design Levers: Constraints, optimization target, traffic/time windows, alternatives.
+Boundary: Not [map-explorer]; route construction dominates.
+
+Use for logistics, travel, field work, deliveries, and site visits.
+
+⸻
+
+[staffing-optimizer]
+
+Taxon: Planning → Labor Coverage Optimization System
+Demo Signature: Demand, availability, roles, shifts, coverage gaps, proposed schedule.
+Isolated Function: Assigns people to meet coverage constraints.
+Design Levers: Skill matching, fairness, labor rules, overtime, preferences.
+Boundary: Not [staff-scheduler]; optimization dominates manual scheduling.
+
+Use when staffing has rules and tradeoffs.
+
+⸻
+
+[budget-planning-workbench]
+
+Taxon: Planning → Financial Allocation Workspace
+Demo Signature: Budget categories, assumptions, scenarios, variance, approvals.
+Isolated Function: Helps users allocate money across plans.
+Design Levers: Scenario modeling, constraints, approvals, rollups, variance.
+Boundary: Not [spreadsheet].
+
+Use when financial planning needs structure beyond a table.
+
+⸻
+
+[portfolio-planner]
+
+Taxon: Planning → Multi-Initiative Decision System
+Demo Signature: Initiatives, cost/value/risk, capacity, priorities, roadmap view.
+Isolated Function: Helps choose and sequence a portfolio of work/investments.
+Design Levers: Scoring, constraints, dependencies, strategic alignment, scenarios.
+Boundary: Not [project-planner]; multiple competing initiatives dominate.
+
+Use when selecting the set matters as much as executing one item.
+
+⸻
+
+[capacity-model]
+
+Taxon: Planning → Supply/Demand Fit Model
+Demo Signature: Demand curve, capacity limits, bottlenecks, assumptions, scenarios.
+Isolated Function: Models whether supply can satisfy demand.
+Design Levers: Assumptions, bottlenecks, buffers, growth, utilization.
+Boundary: Not [capacity-planner] when the model itself is the artifact.
+
+Use when understanding constraints matters before scheduling or hiring.
+
+⸻
+
+[simulation-lab]
+
+Taxon: Planning → Experimental Model Workspace
+Demo Signature: Parameters, run controls, outputs, scenario history, comparison.
+Isolated Function: Lets users run repeated experiments against a model.
+Design Levers: Parameters, randomness, repeatability, output charts, saved runs.
+Boundary: Not [simulator]; experimentation environment dominates.
+
+Use when repeated “what happens if…” testing is the workflow.
+
+⸻
+
+[what-if-analysis]
+
+Taxon: Planning → Assumption Sensitivity Surface
+Demo Signature: Inputs, changed assumptions, resulting deltas, comparison.
+Isolated Function: Shows how outputs change when assumptions change.
+Design Levers: Baseline, deltas, sliders, sensitivity ranking, scenario saving.
+Boundary: Not [calculator]; comparative deltas dominate.
+
+Use when consequences of changes matter more than one result.
+
+⸻
+
+[tradeoff-explorer]
+
+Taxon: Planning → Competing Objective Comparison Tool
+Demo Signature: Options, criteria, weights, tradeoff curves, recommendation.
+Isolated Function: Helps users understand compromises between objectives.
+Design Levers: Weighting, Pareto frontier, explanation, constraints, preference capture.
+Boundary: Not [comparison-page]; weighted tradeoff logic dominates.
+
+Use when no option wins on every dimension.
+
+⸻
+
+Class IX: Integration and Protocol Inspection Systems
+
+These are not raw infrastructure. They are visible instruments for understanding infrastructure behavior.
+
+⸻
+
+[api-explorer]
+
+Taxon: Integration → Interactive API Inspection Tool
+Demo Signature: Endpoint list, parameters, auth mock, request/response preview.
+Isolated Function: Lets users understand and try API behavior.
+Design Levers: Example payloads, error states, docs, code snippets, environment switching.
+Boundary: Not [endpoint]; exploration is user-facing.
+
+Use when API behavior must be demoable.
+
+⸻
+
+[webhook-inspector]
+
+Taxon: Integration → Event Delivery Debugger
+Demo Signature: Webhook events, payloads, delivery status, retries, errors.
+Isolated Function: Lets users inspect webhook behavior.
+Design Levers: Payload formatting, retry controls, signature verification, test events.
+Boundary: Not [webhook]; the inspector qualifies, the webhook does not.
+
+Use when event delivery must be visible and debuggable.
+
+⸻
+
+[event-stream-viewer]
+
+Taxon: Integration → Live Event Inspection Surface
+Demo Signature: Streaming events, filters, payload details, timestamps, partitions/topics.
+Isolated Function: Lets users observe and inspect event flow.
+Design Levers: Backpressure display, filtering, replay, schema display, lag.
+Boundary: Not [event-bus].
+
+Use when event systems need visibility.
+
+⸻
+
+[queue-monitor]
+
+Taxon: Integration → Queue State Visibility Surface
+Demo Signature: Queue depth, workers, failed jobs, retries, latency, dead-letter queue.
+Isolated Function: Shows whether queued work is flowing.
+Design Levers: Retry controls, failure grouping, job details, throughput charts.
+Boundary: Not [queue-worker]; monitoring qualifies.
+
+Use when async work needs operational visibility.
+
+⸻
+
+[integration-health-console]
+
+Taxon: Integration → External Connection Status Hub
+Demo Signature: Connected services, sync status, errors, credentials, last successful run.
+Isolated Function: Shows whether integrations are healthy.
+Design Levers: Error explanations, reconnection flows, sync history, ownership.
+Boundary: Not [integration]; health management qualifies.
+
+Use when external dependencies break workflows.
+
+⸻
+
+[payload-mapper]
+
+Taxon: Integration → Message Shape Translation Tool
+Demo Signature: Source payload, target payload, field mappings, transform preview.
+Isolated Function: Converts one integration payload shape into another.
+Design Levers: Field transforms, examples, validation, optional fields, error handling.
+Boundary: Not [mapping-workbench] when message payloads dominate.
+
+Use when integrations fail because systems speak different shapes.
+
+⸻
+
+[contract-test-harness]
+
+Taxon: Integration → API/Service Agreement Tester
+Demo Signature: Contract spec, provider/consumer tests, pass/fail, diffs.
+Isolated Function: Tests whether systems honor agreed interfaces.
+Design Levers: Schema diffs, breaking changes, mock responses, versioning.
+Boundary: Not [test-runner]; interface contracts dominate.
+
+Use when independent systems must not surprise each other.
+
+⸻
+
+[schema-registry-browser]
+
+Taxon: Integration → Message Schema Catalog Surface
+Demo Signature: Schemas, versions, compatibility, producers/consumers, examples.
+Isolated Function: Lets users inspect and govern message schemas.
+Design Levers: Version comparison, compatibility rules, lineage, ownership.
+Boundary: Not [schema]; registry browsing and governance qualify.
+
+Use for event-driven systems and data contracts.
+
+⸻
+
+[retry-console]
+
+Taxon: Integration → Failed Operation Recovery Surface
+Demo Signature: Failed operations, error causes, retry controls, history, status.
+Isolated Function: Lets users safely retry failed jobs/events/syncs.
+Design Levers: Retry scope, idempotency warnings, batching, dry run, audit.
+Boundary: Not [button]; safe recovery needs context.
+
+Use when failed automation requires human judgment.
+
+⸻
+
+Compound Esoteric Patterns
+
+These are promptable system recipes made from multiple tokens.
+
+[case-dossier] + [evidence-locker] + [decision-table]
+
+Creates an adjudication system.
+Best for: claims, disputes, investigations, eligibility, HR review.
+
+Prompt shape:
+“Build a case adjudication workspace with a dossier, evidence locker, decision table, status history, and final determination screen.”
+
+⸻
+
+[rag-inspector] + [citation-auditor] + [golden-dataset-manager]
+
+Creates a grounded AI QA system.
+Best for: support bots, legal research, policy assistants, internal knowledge AI.
+
+Prompt shape:
+“Build a RAG quality console that shows retrieved chunks, generated answers, citation support, and golden test cases.”
+
+⸻
+
+[policy-simulator] + [compliance-matrix] + [control-mapper]
+
+Creates a governance planning system.
+Best for: compliance teams, regulated products, security controls.
+
+Prompt shape:
+“Build a policy simulation and compliance mapping tool that shows proposed rules, affected controls, evidence gaps, and projected compliance impact.”
+
+⸻
+
+[entity-resolution-workbench] + [lineage-explorer] + [reconciliation-workbench]
+
+Creates a data trust system.
+Best for: customer data platforms, finance ops, migrations, master data.
+
+Prompt shape:
+“Build a data trust workbench that resolves duplicate entities, traces record lineage, and reconciles mismatched source systems.”
+
+⸻
+
+[feature-flag-console] + [release-dashboard] + [rollback-console]
+
+Creates a safe release system.
+Best for: SaaS platforms, DevOps tools, internal deployment systems.
+
+Prompt shape:
+“Build a release operations console with feature flags, rollout status, readiness checks, and rollback controls.”
+
+⸻
+
+[threat-modeling-workbench] + [attack-surface-map] + [vulnerability-triage]
+
+Creates a security planning system.
+Best for: security reviews, application security, platform risk.
+
+Prompt shape:
+“Build a security risk workspace that maps assets, threat paths, exposed surfaces, vulnerabilities, owners, and mitigation status.”
+
+⸻
+
+[simulation-lab] + [what-if-analysis] + [tradeoff-explorer]
+
+Creates a decision modeling system.
+Best for: strategy, finance, logistics, policy, planning.
+
+Prompt shape:
+“Build a scenario modeling lab where users adjust assumptions, compare outcomes, and explore tradeoffs between cost, speed, risk, and coverage.”
+
+⸻
+
+High-Precision Prompt Tokens
+
+These are the strongest esoteric terms from this supplement:
+
+[decision-table]
+[eligibility-checker]
+[policy-simulator]
+[constraint-solver]
+[case-dossier]
+[evidence-locker]
+[compliance-matrix]
+[knowledge-graph-explorer]
+[ontology-editor]
+[entity-resolution-workbench]
+[lineage-explorer]
+[reconciliation-workbench]
+[data-quality-monitor]
+[schema-drift-monitor]
+[model-arena]
+[prompt-regression-suite]
+[rag-inspector]
+[citation-auditor]
+[agent-trace-viewer]
+[observability-console]
+[runbook-executor]
+[feature-flag-console]
+[threat-modeling-workbench]
+[fraud-review-console]
+[scenario-planner]
+[tradeoff-explorer]
+[webhook-inspector]
+[event-stream-viewer]
+[contract-test-harness]
+
+Practical Rule
+
+Core manual tokens tell the AI what kind of artifact to build.
+
+Supplement tokens tell the AI what kind of system behavior must exist inside the artifact.
+
+So:
+
+“Build a dashboard” creates visibility.
+
+“Build an [slo-dashboard]” creates reliability accounting.
+
+“Build a search tool” creates retrieval.
+
+“Build a [rag-inspector]” creates retrieval debugging.
+
+“Build a workflow editor” creates process design.
+
+“Build a [runbook-executor]” creates guided operational intervention.
+
+That is the upgrade path: generic artifact → specific operating logic.
