@@ -1,5 +1,7 @@
 # Wordsmith
 
+**Release status:** public source preview of the deterministic plugin and CLI. Search the governed manuals, compile an operative contract and validate the result locally. The runtime does not make model calls.
+
 Wordsmith is a deterministic Codex plugin for searching six governed AI Field Manuals and helping the active Codex agent compile ordinary requests into explicit operative contracts.
 
 The runtime never delegates semantic interpretation, token selection, obligation expansion, or final contract writing to a local language model. Those decisions remain with the active Codex agent and are made through the manually invoked Wordsmith skill.
@@ -31,7 +33,7 @@ python3 plugins/wordsmith/scripts/install_cli.py install
 ## Plugin installation
 
 ```bash
-codex plugin marketplace add /home/director/wordsmith
+codex plugin marketplace add "$PWD"
 codex plugin add wordsmith@wordsmith
 ```
 
@@ -45,8 +47,9 @@ python3 plugins/wordsmith/scripts/manage_hook.py disable
 
 ## Verification
 
+Run these from the repository root. The optional Codex plugin-creator validator is host-provided, not bundled with this repository.
+
 ```bash
 python3 -m unittest discover -s tests -v
 python3 plugins/wordsmith/bin/wordsmith index check
-python3 /home/director/.codex/skills/.system/plugin-creator/scripts/validate_plugin.py plugins/wordsmith
 ```
